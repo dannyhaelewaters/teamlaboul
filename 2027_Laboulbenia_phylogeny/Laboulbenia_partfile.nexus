@@ -1,0 +1,9 @@
+#nexus
+begin sets;
+  charset ITS1 = Laboulbenia_complete_data.nexus: 1-634;
+  charset 58S = Laboulbenia_complete_data.nexus: 635-793;
+  charset ITS2 = Laboulbenia_complete_data.nexus: 794-1273;
+  charset LSU = Laboulbenia_complete_data.nexus: 1274-2250;
+  charset SSU = Laboulbenia_complete_data.nexus: 2251-2804;
+end;
+
