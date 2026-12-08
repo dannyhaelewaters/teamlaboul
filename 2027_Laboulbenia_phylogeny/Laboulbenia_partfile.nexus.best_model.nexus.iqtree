@@ -1,0 +1,1163 @@
+IQ-TREE 3.0.1 built Sep 16 2025
+
+Partition file name: Laboulbenia_partfile.nexus.best_model.nexus
+Input file name: Laboulbenia_complete_data.nexus
+Type of analysis: ModelFinder + tree reconstruction + non-parametric bootstrap (1000 replicates)
+Random seed number: 925895
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used partition models please also cite:
+
+Olga Chernomor, Arndt von Haeseler, and Bui Quang Minh (2016)
+Terrace aware data structure for phylogenomic inference from
+supermatrices. Syst. Biol., 65:997-1008.
+https://doi.org/10.1093/sysbio/syw037
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 259 taxa with 4 partitions and 2804 total sites (23.1832% missing data)
+
+  ID	Type	Seq	Site	Unique	Infor	Invar	Const	Name
+   1	DNA	118	634	585	485	102	102	ITS1
+   2	DNA	225	713	346	115	494	494	58S_SSU
+   3	DNA	180	480	448	334	89	89	ITS2
+   4	DNA	243	977	610	297	553	553	LSU
+
+Column meanings:
+  Unique: Number of unique site patterns
+  Infor:  Number of parsimony-informative sites
+  Invar:  Number of invariant sites
+  Const:  Number of constant sites (can be subset of invariant sites)
+
+SUBSTITUTION PROCESS
+--------------------
+
+Edge-linked-proportional partition model with separate substitution models and separate rates across sites
+
+  ID  Model           Speed  Parameters
+   1  GTR+FU+I+G4    2.6563  GTR+FU{0.23473,0.314346,0.299491,0.151433}+I{0.0213191}+G4{2.23592}
+   2  HKY+FU+I+G4    0.0378  HKY+FU{0.247419,0.241009,0.290674,0.220897}+I{0.484972}+G4{0.725947}
+   3  GTR+FU+I+G4    1.7696  GTR+FU{0.143522,0.360811,0.344161,0.151506}+I{0.048643}+G4{0.85646}
+   4  GTR+FU+I+G4    0.2492  GTR+FU{0.221645,0.272995,0.334462,0.170899}+I{0.383185}+G4{0.478691}
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -33994.9727 (s.e. 772.5449)
+Unconstrained log-likelihood (without tree): -16343.6574
+Number of free parameters (#branches + #model parameters): 520
+Akaike information criterion (AIC) score: 69029.9454
+Corrected Akaike information criterion (AICc) score: 69267.2822
+Bayesian information criterion (BIC) score: 72118.1226
+
+Marginal log-likelihood of the tree: -36850.4690
+Marginal Akaike information criterion (mAIC) score: 74740.9380
+
+Total tree length (sum of branch lengths): 28.4281
+Sum of internal branch lengths: 12.1532 (42.7507% of tree length)
+
+WARNING: 84 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Botryandromyces_heteroceri_D._Haelew._4197b' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / standard bootstrap support (%)
+
++---Botryandromyces_heteroceri_D._Haelew._4197b
+|
+|                                                                 +-----------------------------Hesperomyces_parexochomi_D._Haelew._1465b
+|                                              +------------------| (99.8/100)
+|                                              |                  +------------------------Nycteromyces_streblidinus_D._Haelew._1324e
+|                                         +----| (87.9/58)
+|                                         |    |             +-----------Eucantharomyces_egae_LG359
+|                                         |    +-------------| (98.7/98)
+|                                         |                  +--Misgomyces_dyschirii_LG487
+|                                      +--| (74.2/14)
+|                                      |  |  +**Laboulbenia_pheropsophi_D._Haelew._1009b
+|                                      |  +--| (92/100)
+|                                      |     +**Laboulbenia_pheropsophi_D._Haelew._1009a
+|                                   +--| (61/9)
+|                                   |  |     +**Laboulbenia_spissa_nom._prov._D._Haelew._4199c
+|                                   |  |  +**| (0/89)
+|                                   |  |  |  +**Laboulbenia_spissa_nom._prov._D._Haelew._4199d
+|                                   |  +--| (100/100)
+|                                   |     +**Laboulbenia_spissa_nom._prov._D._Haelew._4199e
+|                                +--| (84.9/14)
+|                                |  |        +--Laboulbenia_cf._dorstii_D._Haelew._4194c
+|                                |  |     +--| (71.7/59)
+|                                |  |     |  +--Laboulbenia_sp._D._Haelew._1113d
+|                                |  |  +--| (72.9/85)
+|                                |  |  |  |  +**Laboulbenia_systenae_D._Haelew_1342b_MN394857
+|                                |  |  |  +--| (92.1/100)
+|                                |  |  |     +**Laboulbenia_systenae_D._Haelew_1342c_MN394858
+|                                |  +--| (98.4/96)
+|                                |     +--Laboulbenia_sp._isolate_D._Haelew._971a
+|                             +--| (50.4/9)
+|                             |  |  +--Laboulbenia_insigninoda_D._Haelew._4202b
+|                             |  +--| (100/100)
+|                             |     +**Laboulbenia_insigninoda_D._Haelew._4203a
+|                          +--| (95.4/23)
+|                          |  |     +**Laboulbenia_galeritae_D._Haelew._4181a
+|                          |  |  +--| (88.8/100)
+|                          |  |  |  +**Laboulbenia_galeritae_D._Haelew._4182b
+|                          |  +--| (97.7/95)
+|                          |     +--Laboulbenia_perplexa_D._Haelew._4195c
+|                       +--| (42.3/3)
+|                       |  |              +**Laboulbenia_bradycelli_D._Haelew._5564a
+|                       |  |           +--| (97.3/97)
+|                       |  |           |  +--Laboulbenia_bradycelli_D._Haelew._5903a
+|                       |  |        +--| (87.4/94)
+|                       |  |        |  +--Laboulbenia_benjaminii_D._Haelew._3758a
+|                       |  |     +--| (61.1/58)
+|                       |  |     |  |  +--Laboulbenia_stenolophi_D._Haelew._6766a
+|                       |  |     |  +--| (100/100)
+|                       |  |     |     +**Laboulbenia_anoplogenii_D._Haelew._4479b
+|                       |  |  +--| (99.9/92)
+|                       |  |  |  +--Laboulbenia_pterostichi_D._Haelew._4678b
+|                       |  +--| (76.9/30)
+|                       |     |  +--Laboulbenia_eubradycelli_D._Haelew._4093a
+|                       |     +--| (100/98)
+|                       |        +**Laboulbenia_eubradycelli_D._Haelew._4196b
+|                    +--| (75.4/1)
+|                    |  |        +--Laboulbenia_bruchii_D._Haelew._1346b
+|                    |  |     +--| (100/92)
+|                    |  |     |  +--Laboulbenia_sp._D._Haelew._967a
+|                    |  |  +--| (79/19)
+|                    |  |  |  +--Laboulbenia_hyalopoda_D._Haelew._3755a
+|                    |  +--| (83.5/11)
+|                    |     +--Laboulbenia_casnoniae_D._Haelew._1746a
+|                 +--| (89.6/7)
+|                 |  |  +---Laboulbenia_cf._disonichae_D._Haelew._4194b
+|                 |  +--| (27.9/15)
+|                 |     +----Laboulbenia_temperei_D._Haelew._3962c
+|              +--| (82.7/2)
+|              |  |              +--Laboulbenia_collae_D._Haelew_1456b_MN394845
+|              |  |           +**| (0/48)
+|              |  |           |  +**Laboulbenia_collae_D._Haelew_1461b_MN397131
+|              |  |        +**| (0/2)
+|              |  |        |  |     +--Laboulbenia_collae_D._Haelew._4308b
+|              |  |        |  |  +**| (0/36)
+|              |  |        |  |  |  +**Laboulbenia_collae_D._Haelew._3038a
+|              |  |        |  +**| (0/3)
+|              |  |        |     +--Laboulbenia_collae_D._Haelew._6765a
+|              |  |     +--| (100/99)
+|              |  |     |  |        +--Laboulbenia_collae_D._Haelew_1461a_MN397130
+|              |  |     |  |     +**| (0/27)
+|              |  |     |  |     |  +**Laboulbenia_collae_D._Haelew._4101b
+|              |  |     |  |  +**| (0/29)
+|              |  |     |  |  |  +**Laboulbenia_collae_D._Haelew._3038b
+|              |  |     |  +**| (0/4)
+|              |  |     |     +**Laboulbenia_collae_D._Haelew_1456a_MN394844
+|              |  |  +--| (58.1/6)
+|              |  |  |  |                 +**Laboulbenia_flagellata_D._Haelew_1454a
+|              |  |  |  |              +--| (100/95)
+|              |  |  |  |              |  |           +**Laboulbenia_flagellata_D._Haelew_1454b
+|              |  |  |  |              |  |        +--| (91.3/62)
+|              |  |  |  |              |  |        |  |  +**Laboulbenia_flagellata_D._Haelew._3966a
+|              |  |  |  |              |  |        |  +**| (0/62)
+|              |  |  |  |              |  |        |     |  +--Laboulbenia_flagellata_D._Haelew._4101a
+|              |  |  |  |              |  |        |     +**| (0/40)
+|              |  |  |  |              |  |        |        +**Laboulbenia_flagellata_D._Haelew_1458a
+|              |  |  |  |              |  |     +**| (0/5)
+|              |  |  |  |              |  |     |  |  +--Laboulbenia_sylvatica_D._Haelew._6847a
+|              |  |  |  |              |  |     |  +**| (0/13)
+|              |  |  |  |              |  |     |     +--Laboulbenia_flagellata_D._Haelew._4099a
+|              |  |  |  |              |  |  +**| (0/4)
+|              |  |  |  |              |  |  |  +**Laboulbenia_flagellata_D._Haelew._5649a
+|              |  |  |  |              |  +**| (0/2)
+|              |  |  |  |              |     +**Laboulbenia_flagellata_D._Haelew._6517a
+|              |  |  |  |           +--| (85.9/64)
+|              |  |  |  |           |  |                                +--Laboulbenia_flagellata_D._Haelew_1457b
+|              |  |  |  |           |  |                             +**| (0/14)
+|              |  |  |  |           |  |                             |  +**Laboulbenia_flagellata_D._Haelew_1457a
+|              |  |  |  |           |  |                          +--| (78.6/42)
+|              |  |  |  |           |  |                          |  |     +**Laboulbenia_flagellata_D._Haelew._3321c
+|              |  |  |  |           |  |                          |  |  +**| (0/7)
+|              |  |  |  |           |  |                          |  |  |  +--Laboulbenia_flagellata_D._Haelew._5729a
+|              |  |  |  |           |  |                          |  +**| (0/11)
+|              |  |  |  |           |  |                          |     +**Laboulbenia_flagellata_D._Haelew._3321d
+|              |  |  |  |           |  |                       +--| (52.1/34)
+|              |  |  |  |           |  |                       |  +**Laboulbenia_flagellata_H85-1_KY350538
+|              |  |  |  |           |  |                    +**| (0/2)
+|              |  |  |  |           |  |                    |  +--Laboulbenia_flagellata_D._Haelew._5711a
+|              |  |  |  |           |  |                 +**| (0/1)
+|              |  |  |  |           |  |                 |  +**Laboulbenia_flagellata_D._Haelew._5755a
+|              |  |  |  |           |  |              +**| (0/1)
+|              |  |  |  |           |  |              |  +**Laboulbenia_flagellata_D._Haelew._5354a
+|              |  |  |  |           |  |           +**| (0/3)
+|              |  |  |  |           |  |           |  +**Laboulbenia_flagellata_D._Haelew._4733a
+|              |  |  |  |           |  |        +**| (0/8)
+|              |  |  |  |           |  |        |  |           +**Laboulbenia_flagellata_D._Haelew._5712a
+|              |  |  |  |           |  |        |  |        +--| (72.4/58)
+|              |  |  |  |           |  |        |  |        |  +--Laboulbenia_flagellata_D._Haelew._5576a
+|              |  |  |  |           |  |        |  |     +--| (92.6/80)
+|              |  |  |  |           |  |        |  |     |  +**Laboulbenia_flagellata_D._Haelew._7308a
+|              |  |  |  |           |  |        |  |  +--| (97.6/97)
+|              |  |  |  |           |  |        |  |  |  +**Laboulbenia_flagellata_D._Haelew._7308b
+|              |  |  |  |           |  |        |  +--| (75.2/36)
+|              |  |  |  |           |  |        |     |  +**Laboulbenia_flagellata_D._Haelew._4538a
+|              |  |  |  |           |  |        |     +--| (83.7/65)
+|              |  |  |  |           |  |        |        +**Laboulbenia_flagellata_E11T11_MT703824
+|              |  |  |  |           |  |     +--| (0/8)
+|              |  |  |  |           |  |     |  +**Laboulbenia_flagellata_D._Haelew_1457c
+|              |  |  |  |           |  |  +**| (0/24)
+|              |  |  |  |           |  |  |  +**Laboulbenia_flagellata_D._Haelew._6770b
+|              |  |  |  |           |  +--| (99.6/83)
+|              |  |  |  |           |     |        +--Laboulbenia_flagellata_D._Haelew._4480a
+|              |  |  |  |           |     |     +--| (90.4/54)
+|              |  |  |  |           |     |     |  |     +**Laboulbenia_flagellata_D._Haelew._6617b
+|              |  |  |  |           |     |     |  |  +**| (0/88)
+|              |  |  |  |           |     |     |  |  |  +--Laboulbenia_flagellata_isolate_E13T1_MT703825
+|              |  |  |  |           |     |     |  +--| (93.8/48)
+|              |  |  |  |           |     |     |     +**Laboulbenia_flagellata_D._Haelew._6617a
+|              |  |  |  |           |     |  +--| (77.1/14)
+|              |  |  |  |           |     |  |  |  +--Laboulbenia_elaphri_D._Haelew._5732a
+|              |  |  |  |           |     |  |  +**| (0/23)
+|              |  |  |  |           |     |  |     |     +**Laboulbenia_expectata_D._Haelew._4363a
+|              |  |  |  |           |     |  |     |  +**| (0/86)
+|              |  |  |  |           |     |  |     |  |  +**Laboulbenia_flagellata_D._Haelew._4483a
+|              |  |  |  |           |     |  |     +--| (99.8/100)
+|              |  |  |  |           |     |  |        +**Laboulbenia_expectata_D._Haelew._5577a
+|              |  |  |  |           |     +**| (0/12)
+|              |  |  |  |           |        +--Laboulbenia_flagellata_D._Haelew._5991a
+|              |  |  |  |        +--| (99.8/82)
+|              |  |  |  |        |  |  +**Laboulbenia_flagellata_D._Haelew._3769a
+|              |  |  |  |        |  +--| (96/87)
+|              |  |  |  |        |     |  +**Laboulbenia_flagellata_D.Haelew._6788a
+|              |  |  |  |        |     +**| (0/30)
+|              |  |  |  |        |        +**Laboulbenia_flagellata_isolate_E13T11_MT703826
+|              |  |  |  |     +--| (83.8/46)
+|              |  |  |  |     |  |        +--Laboulbenia_pseudomasei_D._Haelew._4581a
+|              |  |  |  |     |  |     +--| (96.7/45)
+|              |  |  |  |     |  |     |  |  +--Laboulbenia_pseudomasei_ADK6258
+|              |  |  |  |     |  |     |  +**| (0/53)
+|              |  |  |  |     |  |     |     +**Laboulbenia_pseudomasei_ADK6418
+|              |  |  |  |     |  |  +--| (50/43)
+|              |  |  |  |     |  |  |  +**Laboulbenia_pseudomasei_ADK6368
+|              |  |  |  |     |  +--| (44.9/35)
+|              |  |  |  |     |     |  +--Laboulbenia_rougetii_D._Haelew._4772b
+|              |  |  |  |     |     +--| (84.8/44)
+|              |  |  |  |     |        +**Laboulbenia_pseudomasei_E13T4
+|              |  |  |  |  +--| (88.5/70)
+|              |  |  |  |  |  |        +--Laboulbenia_elongata_D._Haelew._4179a
+|              |  |  |  |  |  |     +--| (98.7/98)
+|              |  |  |  |  |  |     |  |  +**Laboulbenia_elongata_D._Haelew._4183a
+|              |  |  |  |  |  |     |  +--| (99.6/100)
+|              |  |  |  |  |  |     |     |  +**Laboulbenia_elongata_D._Haelew._4184a
+|              |  |  |  |  |  |     |     +**| (0/97)
+|              |  |  |  |  |  |     |        +**Laboulbenia_elongata_D._Haelew._4187b
+|              |  |  |  |  |  |  +--| (96.7/94)
+|              |  |  |  |  |  |  |  +--Laboulbenia_magnifica_sp._nov._D._Haelew._4645b
+|              |  |  |  |  |  +--| (82.6/54)
+|              |  |  |  |  |     |  +**Laboulbenia_sp._D._Haelew._6504a
+|              |  |  |  |  |     +--| (97.9/99)
+|              |  |  |  |  |        +**Laboulbenia_sp._D._Haelew._6480a
+|              |  |  |  +--| (24.4/28)
+|              |  |  |     |  +**Laboulbenia_giardii_D._Haelew._3052a
+|              |  |  |     +--| (100/100)
+|              |  |  |        |  +**Laboulbenia_giardii_D._Haelew._4154a
+|              |  |  |        +**| (0/88)
+|              |  |  |           +**Laboulbenia_giardii_D._Haelew._4170a
+|              |  +--| (79.7/4)
+|              |     |     +**Laboulbenia_quarantenae_D._Haelew._5696a
+|              |     |  +--| (93.3/98)
+|              |     |  |  +**Laboulbenia_quarantenae_E13T12_MT371368
+|              |     +--| (99.5/92)
+|              |        +--Laboulbenia_vulgaris_D._Haelew._5675a
+|           +--| (79.3/1)
+|           |  |           +--Laboulbenia_anisodactyli_D._Haelew._6787a
+|           |  |        +--| (98.9/97)
+|           |  |        |  |  +**Laboulbenia_coneglianensis_D._Haelew._6609a
+|           |  |        |  +**| (0/56)
+|           |  |        |     +**Laboulbenia_coneglianensis_D._Haelew._6789a
+|           |  |     +--| (82.5/57)
+|           |  |     |  |     +--Laboulbenia_cf._coneglianensis_D._Haelew._4715a
+|           |  |     |  |  +--| (86.5/73)
+|           |  |     |  |  |  +--Laboulbenia_algerina_D._Haelew._5406a
+|           |  |     |  +--| (74.7/40)
+|           |  |     |     |     +--Laboulbenia_coneglianensis_D._Haelew._3759a
+|           |  |     |     |  +**| (0/61)
+|           |  |     |     |  |  +**Laboulbenia_coneglanensis_MG029H_MN394847
+|           |  |     |     +**| (0/70)
+|           |  |     |        +**Laboulbenia_coneglanensis_MG029G_MN394846
+|           |  |  +--| (100/88)
+|           |  |  |  +--Laboulbenia_melanaria_D._Haelew._5353a
+|           |  +--| (99.9/83)
+|           |     |                    +**Laboulbenia_notiophili_D._Haelew._3334a
+|           |     |                 +--| (80.7/45)
+|           |     |                 |  +**Laboulbenia_notiophili_D._Haelew._5506a
+|           |     |              +**| (0/25)
+|           |     |              |  +--Laboulbenia_notiophili_D._Haelew._6763a
+|           |     |           +--| (0/63)
+|           |     |           |  +**Laboulbenia_notiophili_D._Haelew._5505a
+|           |     |        +--| (78.3/63)
+|           |     |        |  +--Laboulbenia_notiophili_D._Haelew._4235a
+|           |     |     +--| (82.2/49)
+|           |     |     |  |              +**Laboulbenia_notiophili_D._Haelew._5356a
+|           |     |     |  |           +**| (0/4)
+|           |     |     |  |           |  |     +**Laboulbenia_notiophili_D._Haelew._5405a
+|           |     |     |  |           |  |  +**| (0/57)
+|           |     |     |  |           |  |  |  +**Laboulbenia_notiophili_D._Haelew._6003a
+|           |     |     |  |           |  +**| (0/21)
+|           |     |     |  |           |     |  +**Laboulbenia_notiophili_ADK6360-3
+|           |     |     |  |           |     +**| (0/65)
+|           |     |     |  |           |        +**Laboulbenia_notiophili_ADK6422
+|           |     |     |  |        +**| (0/2)
+|           |     |     |  |        |  +**Laboulbenia_notiophili_D._Haelew._5726a
+|           |     |     |  |     +**| (0/6)
+|           |     |     |  |     |  +**Laboulbenia_notiophili_D._Haelew._5363a
+|           |     |     |  |  +--| (98.1/95)
+|           |     |     |  |  |  +--Laboulbenia_notiophili_D._Haelew._5725a
+|           |     |     |  +**| (0/15)
+|           |     |     |     |              +--Laboulbenia_stilicicola_D._Haelew._4057a
+|           |     |     |     |           +**| (0/26)
+|           |     |     |     |           |  +**Laboulbenia_stilicicola_D._Haelew._4057c
+|           |     |     |     |        +**| (0/25)
+|           |     |     |     |        |  +**Laboulbenia_stilicicola_D._Haelew._5723a
+|           |     |     |     |     +**| (0/57)
+|           |     |     |     |     |  +**Laboulbenia_stilicicola_D._Haelew._5724a
+|           |     |     |     |  +--| (89.4/65)
+|           |     |     |     |  |  +**Laboulbenia_stilicicola_D._Haelew_1467a_MN394856
+|           |     |     |     +--| (17/20)
+|           |     |     |        +--Laboulbenia_metableti_D._Haelew._4573a
+|           |     |  +--| (82/73)
+|           |     |  |  |     +**Laboulbenia_notiophili_D._Haelew._4193a
+|           |     |  |  |  +**| (0/35)
+|           |     |  |  |  |  +**Laboulbenia_notiophili_D._Haelew._4728a
+|           |     |  |  +**| (0/50)
+|           |     |  |     +**Laboulbenia_notiophili_D._Haelew._4476a
+|           |     +--| (91.6/82)
+|           |        +--Laboulbenia_calathi_D._Haelew._1007a
+|        +--| (72.1/12)
+|        |  |              +--Laboulbenia_cristata_D._Haelew._3770a
+|        |  |           +--| (93.8/93)
+|        |  |           |  |     +**Laboulbenia_cristata_D._Haelew._3970a
+|        |  |           |  |  +--| (96.9/99)
+|        |  |           |  |  |  |  +**Laboulbenia_cristata_D._Haelew._3970b
+|        |  |           |  |  |  +**| (0/69)
+|        |  |           |  |  |     +**Laboulbenia_cristata_D._Haelew._3970d
+|        |  |           |  +--| (61.4/57)
+|        |  |           |     |     +**Laboulbenia_cristata_D._Haelew._5713c
+|        |  |           |     |  +--| (86.9/94)
+|        |  |           |     |  |  +**Laboulbenia_cristata_D._Haelew._6790a
+|        |  |           |     +**| (0/26)
+|        |  |           |        |     +**Laboulbenia_cristata_D._Haelew._6624a
+|        |  |           |        |  +**| (0/99)
+|        |  |           |        |  |  +**Laboulbenia_cristata_D._Haelew._6625a
+|        |  |           |        +--| (88/74)
+|        |  |           |           +**Laboulbenia_cristata_D._Haelew._6623a
+|        |  |        +--| (100/99)
+|        |  |        |  +--Laboulbenia_diopsidis_D._Haelew_1254a_MN394848
+|        |  |     +--| (53.8/10)
+|        |  |     |  +---Laboulbenia_sp_D._Haelew._7179a
+|        |  |  +--| (74.7/9)
+|        |  |  |  |     +**Laboulbenia_ophoni_D._Haelew._4083a
+|        |  |  |  |  +--| (98.1/100)
+|        |  |  |  |  |  +**Laboulbenia_ophoni_D._Haelew._4714a
+|        |  |  |  +--| (98.8/93)
+|        |  |  |     +--Laboulbenia_sp._D._Haelew._4256a
+|        |  +--| (87.4/8)
+|        |     |                 +**Laboulbenia_fasciculata_D._Haelew._3044a
+|        |     |              +**| (0/100)
+|        |     |              |  +**Laboulbenia_fasciculata_D._Haelew._5902a
+|        |     |           +--| (99.9/100)
+|        |     |           |  +**Laboulbenia_fasciculata_ex_Patrobus_atrorufus_ADK6261
+|        |     |        +--| (100/98)
+|        |     |        |  |  +**Laboulbenia_fasciculata_D._Haelew._3045a
+|        |     |        |  +--| (96.9/100)
+|        |     |        |     +**Laboulbenia_fasciculata_f_omophroni_D._Haelew._5756a
+|        |     |     +--| (90.1/56)
+|        |     |     |  |     +**Laboulbenia_bicornis_D._Haelew._1229b
+|        |     |     |  |  +--| (100/100)
+|        |     |     |  |  |  +**Laboulbenia_bicornis_D._Haelew._4333a
+|        |     |     |  +--| (99.6/99)
+|        |     |     |     |  +**Laboulbenia_gyrinicola_D._Haelew._4489a
+|        |     |     |     +--| (95.3/100)
+|        |     |     |        +--Laboulbenia_gyrinicola_D._Haelew._4489b
+|        |     |  +--| (99/54)
+|        |     |  |  |     +**Laboulbenia_inflata_D._Haelew._6786a
+|        |     |  |  |  +--| (88.2/100)
+|        |     |  |  |  |  +**Laboulbenia_sp._D._Haelew._6574a
+|        |     |  |  +--| (99.3/91)
+|        |     |  |     |        +**Laboulbenia_philonthi_D._Haelew._6518a
+|        |     |  |     |     +--| (0/100)
+|        |     |  |     |     |  +**Laboulbenia_philonthi_D._Haelew._6622a
+|        |     |  |     |  +**| (0/85)
+|        |     |  |     |  |  +**Laboulbenia_philonthi_MG155
+|        |     |  |     +--| (99.8/87)
+|        |     |  |        +--Laboulbenia_philonthi_D._Haelew._6604a
+|        |     +--| (87.2/15)
+|        |        |        +--Laboulbenia_argutoris_D._Haelew._3035a
+|        |        |     +**| (0/62)
+|        |        |     |  +**Laboulbenia_aubryi_D._Haelew._3756a
+|        |        |  +--| (100/72)
+|        |        |  |  +**Laboulbenia_argutoris_D._Haelew._4095a
+|        |        +--| (100/99)
+|        |           +**Laboulbenia_argutoris_D._Haelew._4465b
+|     +--| (99/70)
+|     |  |           +--Laboulbenia_elaphricola_D._Haelew._4103a
+|     |  |        +--| (100/100)
+|     |  |        |  |  +**Laboulbenia_vulgaris_D._Haelew._5689a
+|     |  |        |  +--| (95.1/100)
+|     |  |        |     +**Laboulbenia_vulgaris_D._Haelew._5690a
+|     |  |     +--| (67.8/50)
+|     |  |     |  |  +**Laboulbenia_thaxteri_D._Haelew._3982d
+|     |  |     |  +--| (100/100)
+|     |  |     |     |  +**Laboulbenia_thaxteri_D._Haelew._6762a
+|     |  |     |     +--| (100/65)
+|     |  |     |        +--Laboulbenia_thaxteri_D._Haelew._4064a
+|     |  |  +--| (90.7/49)
+|     |  |  |  |  +--Laboulbenia_vulgaris_D._Haelew._5347b
+|     |  |  |  +--| (100/100)
+|     |  |  |     |  +--Laboulbenia_vulgaris_D._Haelew._5702a
+|     |  |  |     +**| (0/76)
+|     |  |  |        +**Laboulbenia_vulgaris_D._Haelew._4711a
+|     |  +--| (96.2/53)
+|     |     |              +--Laboulbenia_kobilae_D._Haelew._6549a
+|     |     |           +--| (95.3/100)
+|     |     |           |  +--Laboulbenia_kobilae_D._Haelew._6553a
+|     |     |        +--| (100/98)
+|     |     |        |  |     +**Laboulbenia_kobilae_D._Haelew._6553d
+|     |     |        |  |  +--| (77.5/63)
+|     |     |        |  |  |  |  +**Laboulbenia_shanorii_D._Haelew._6554a
+|     |     |        |  |  |  +**| (0/38)
+|     |     |        |  |  |     +--Laboulbenia_shanorii_D._Haelew._7154a
+|     |     |        |  +--| (71.9/55)
+|     |     |        |     |  +--Laboulbenia_shanorii_D._Haelew._6551a
+|     |     |        |     +--| (96/98)
+|     |     |        |        +--Laboulbenia_shanorii_D._Haelew._6551b
+|     |     |     +--| (89.7/70)
+|     |     |     |  |              +--Laboulbenia_nebriae_D._Haelew._5706a
+|     |     |     |  |           +--| (0/18)
+|     |     |     |  |           |  |     +--Laboulbenia_sp_D._Haelew._5707a
+|     |     |     |  |           |  |  +--| (0/13)
+|     |     |     |  |           |  |  |  |              +**Laboulbenia_vulgaris_D._Haelew._5727a
+|     |     |     |  |           |  |  |  |           +**| (0/12)
+|     |     |     |  |           |  |  |  |           |  +--Laboulbenia_vulgaris_D._Haelew._4231b
+|     |     |     |  |           |  |  |  |        +**| (0/4)
+|     |     |     |  |           |  |  |  |        |  +**Laboulbenia_vulgaris_D._Haelew._3776b
+|     |     |     |  |           |  |  |  |     +**| (0/5)
+|     |     |     |  |           |  |  |  |     |  +**Laboulbenia_vulgaris_D._Haelew._3774a
+|     |     |     |  |           |  |  |  |  +--| (0/23)
+|     |     |     |  |           |  |  |  |  |  +**Laboulbenia_vulgaris_D._Haelew._4375a
+|     |     |     |  |           |  |  |  +**| (0/5)
+|     |     |     |  |           |  |  |     +**Laboulbenia_vulgaris_D._Haelew._5728a
+|     |     |     |  |           |  +**| (0/14)
+|     |     |     |  |           |     +**Laboulbenia_vulgaris_D.Haelew._6636a
+|     |     |     |  |           |
+|     |     |     |  |        +--| (94.6/5)
+|     |     |     |  |        |  |     +**Laboulbenia_sp_D._Haelew._5705a
+|     |     |     |  |        |  |  +**| (0/100)
+|     |     |     |  |        |  |  |  +**Laboulbenia_sp_D._Haelew._5705c
+|     |     |     |  |        |  +--| (97.4/51)
+|     |     |     |  |        |     +**Laboulbenia_vulgaris_D._Haelew._5714a
+|     |     |     |  |     +--| (35.2/18)
+|     |     |     |  |     |  |        +**Laboulbenia_vulgaris_D._Haelew_1455a_MN397135
+|     |     |     |  |     |  |     +**| (0/50)
+|     |     |     |  |     |  |     |  +**Laboulbenia_vulgaris_D._Haelew_1455b_MN397136
+|     |     |     |  |     |  |  +**| (0/55)
+|     |     |     |  |     |  |  |  +**Laboulbenia_vulgaris_D._Haelew_1459a_MN397137
+|     |     |     |  |     |  +--| (100/4)
+|     |     |     |  |     |     |           +--Laboulbenia_vulgaris_D._Haelew._5688a
+|     |     |     |  |     |     |        +**| (0/1)
+|     |     |     |  |     |     |        |  |  +**Laboulbenia_vulgaris_ADK5557
+|     |     |     |  |     |     |        |  +--| (84.8/42)
+|     |     |     |  |     |     |        |     +--Laboulbenia_vulgaris_E11T6_MT703823
+|     |     |     |  |     |     |     +**| (0/1)
+|     |     |     |  |     |     |     |  +**Laboulbenia_vulgaris_E0T6_MT703821
+|     |     |     |  |     |     |  +**| (0/2)
+|     |     |     |  |     |     |  |  +--Laboulbenia_vulgaris_E10T2_MT703822
+|     |     |     |  |     |     +**| (0/0)
+|     |     |     |  |     |        +**Laboulbenia_vulgaris_D._Haelew_1460a_MN397138
+|     |     |     |  |  +--| (99.1/70)
+|     |     |     |  |  |  |  +--Laboulbenia_sp_D._Haelew._5710a
+|     |     |     |  |  |  +--| (91/32)
+|     |     |     |  |  |     |        +--Laboulbenia_vulgaris_D._Haelew._6515a
+|     |     |     |  |  |     |     +**| (0/53)
+|     |     |     |  |  |     |     |  +**Laboulbenia_vulgaris_D._Haelew._6515b
+|     |     |     |  |  |     |  +--| (99.3/92)
+|     |     |     |  |  |     |  |  +**Laboulbenia_vulgaris_D._Haelew._6516a
+|     |     |     |  |  |     +**| (0/55)
+|     |     |     |  |  |        +--Laboulbenia_vulgaris_D._Haelew._3069a
+|     |     |     |  +--| (97.3/72)
+|     |     |     |     |                    +**Laboulbenia_vulgaris_D._Haelew._5650a
+|     |     |     |     |                 +**| (0/66)
+|     |     |     |     |                 |  +**Laboulbenia_vulgaris_D._Haelew._5664a
+|     |     |     |     |              +**| (0/66)
+|     |     |     |     |              |  +**Laboulbenia_vulgaris_D._Haelew._5667a
+|     |     |     |     |           +**| (0/66)
+|     |     |     |     |           |  +**Laboulbenia_vulgaris_D._Haelew._5654a
+|     |     |     |     |        +**| (0/80)
+|     |     |     |     |        |  +**Laboulbenia_vulgaris_D._Haelew._3777a
+|     |     |     |     |     +--| (98.9/97)
+|     |     |     |     |     |  +**Laboulbenia_vulgaris_D._Haelew._5697a
+|     |     |     |     |  +--| (72.7/60)
+|     |     |     |     |  |  |     +--Laboulbenia_vulgaris_D._Haelew._6635a
+|     |     |     |     |  |  |  +--| (82.9/93)
+|     |     |     |     |  |  |  |  +--Laboulbenia_vulgaris_D._Haelew._3775a
+|     |     |     |     |  |  +--| (99.3/95)
+|     |     |     |     |  |     +--Laboulbenia_vulgaris_D._Haelew._7184a
+|     |     |     |     +--| (98.8/92)
+|     |     |     |        +--Laboulbenia_vulgaris_D._Haelew._6840a
+|     |     |  +--| (95.8/73)
+|     |     |  |  +--Laboulbenia_vulgaris_D._Haelew._5716a
+|     |     +--| (82.6/29)
+|     |        |     +--Laboulbenia_murmanica_D._Haelew._4334a
+|     |        |  +--| (100/99)
+|     |        |  |  |              +**Laboulbenia_murmanica_D._Haelew._5603a
+|     |        |  |  |           +**| (0/76)
+|     |        |  |  |           |  +**Laboulbenia_murmanica_D._Haelew._5617a
+|     |        |  |  |        +**| (0/50)
+|     |        |  |  |        |  +**Laboulbenia_murmanica_D._Haelew._5619a
+|     |        |  |  |     +**| (0/22)
+|     |        |  |  |     |  +**Laboulbenia_murmanica_D._Haelew._5631a
+|     |        |  |  |  +**| (0/80)
+|     |        |  |  |  |  +**Laboulbenia_murmanica_D._Haelew._5636a
+|     |        |  |  +--| (88/89)
+|     |        |  |     +**Laboulbenia_murmanica_D._Haelew._5622a
+|     |        +--| (48/23)
+|     |           |  +--Laboulbenia_sp_D._Haelew._5708a
+|     |           +--| (44.4/54)
+|     |              +--Laboulbenia_vulgaris_D._Haelew._5709a
+|  +--| (84.7/69)
+|  |  |                       +**Laboulbenia_pedicellata_D._Haelew._4173a
+|  |  |                    +--| (88.7/100)
+|  |  |                    |  +**Laboulbenia_pedicellata_D._Haelew._4173b
+|  |  |                 +--| (89.2/74)
+|  |  |                 |  +--Laboulbenia_pedicellata_D._Haelew._3061a
+|  |  |              +**| (0/40)
+|  |  |              |  |        +**Laboulbenia_pedicellata_D._Haelew._5700a
+|  |  |              |  |     +**| (0/100)
+|  |  |              |  |     |  +**Laboulbenia_pedicellata_D._Haelew._6565a
+|  |  |              |  |  +**| (0/85)
+|  |  |              |  |  |  +**Laboulbenia_pedicellata_D._Haelew._5719a
+|  |  |              |  +--| (96.4/89)
+|  |  |              |     +**Laboulbenia_pedicellata_D._Haelew._5053b
+|  |  |           +--| (92.4/48)
+|  |  |           |  |  +--Laboulbenia_pedicellata_D._Haelew._3230b
+|  |  |           |  +--| (90.7/60)
+|  |  |           |     |     +**Laboulbenia_pedicellata_D._Haelew._5644a
+|  |  |           |     |  +--| (94.1/75)
+|  |  |           |     |  |  +**Laboulbenia_pedicellata_H84-1_KY350537
+|  |  |           |     +**| (0/18)
+|  |  |           |        +**Laboulbenia_pedicellata_ADK6252
+|  |  |        +--| (96.3/87)
+|  |  |        |  +--Laboulbenia_pedicellata_D._Haelew._5676a
+|  |  |     +--| (93.5/82)
+|  |  |     |  +--Laboulbenia_pedicellata_D._Haelew._7177a
+|  |  |  +--| (6.4/18)
+|  |  |  |  |        +**Laboulbenia_pedicellata_D._Haelew._5699a
+|  |  |  |  |     +--| (100/99)
+|  |  |  |  |     |  |     +**Laboulbenia_pedicellata_D._Haelew._4383a
+|  |  |  |  |     |  |  +**| (0/65)
+|  |  |  |  |     |  |  |  +**Laboulbenia_pedicellata_D._Haelew._5348b
+|  |  |  |  |     |  +--| (100/74)
+|  |  |  |  |     |     +**Laboulbenia_pedicellata_D._Haelew._4392a
+|  |  |  |  |  +--| (90.5/92)
+|  |  |  |  |  |  |  +**Laboulbenia_pedicellata_D._Haelew._5703a
+|  |  |  |  |  |  +--| (100/100)
+|  |  |  |  |  |     +**Laboulbenia_pedicellata_D._Haelew._5704a
+|  |  |  |  +--| (58.2/57)
+|  |  |  |     +--Laboulbenia_pedicellata_D._Haelew._3062a
+|  |  +--| (100/87)
+|  |     +--Laboulbenia_pedicellata_D._Haelew._5715a
++--| (83/75)
+|  |        +--Laboulbenia_clivinalis_D._Haelew._3976a
+|  |     +--| (77.2/66)
+|  |     |  +**Laboulbenia_clivinalis_D._Haelew._3037a
+|  |  +--| (99.9/99)
+|  |  |  +--Laboulbenia_clivinalis_D._Haelew._5568a
+|  +--| (88.6/81)
+|     |     +**Laboulbenia_littoralis_ADK5159
+|     |  +--| (89.3/96)
+|     |  |  |  +**Laboulbenia_littoralis_D._Haelew._5585a
+|     |  |  +--| (86.4/100)
+|     |  |     +**Laboulbenia_littoralis_D._Haelew._5609a
+|     +--| (100/93)
+|        |  +**Laboulbenia_slackensis_D._Haelew._4155a
+|        +--| (93.3/99)
+|           |  +--Laboulbenia_slackensis_D._Haelew._4128a
+|           +**| (0/99)
+|              +**Laboulbenia_slackensis_D._Haelew._4131a
+|
++--Botryandromyces_ornatus_AW821
+
+Tree in newick format:
+
+(Botryandromyces_heteroceri_D._Haelew._4197b:0.5864174009,((((((((((((((((Hesperomyces_parexochomi_D._Haelew._1465b:3.7610193430,Nycteromyces_streblidinus_D._Haelew._1324e:3.1054830082)99.8/100:2.4394111132,(Eucantharomyces_egae_LG359:1.5072597200,Misgomyces_dyschirii_LG487:0.4616180636)98.7/98:1.7900102287)87.9/58:0.7063288610,(Laboulbenia_pheropsophi_D._Haelew._1009b:0.0000029656,Laboulbenia_pheropsophi_D._Haelew._1009a:0.0000022733)92/100:0.1470274319)74.2/14:0.0348824211,((Laboulbenia_spissa_nom._prov._D._Haelew._4199c:0.0000023000,Laboulbenia_spissa_nom._prov._D._Haelew._4199d:0.0000022733)0/89:0.0000021476,Laboulbenia_spissa_nom._prov._D._Haelew._4199e:0.0000022733)100/100:0.3043667734)61/9:0.0107059773,(((Laboulbenia_cf._dorstii_D._Haelew._4194c:0.1230176451,Laboulbenia_sp._D._Haelew._1113d:0.1313222581)71.7/59:0.0303823496,(Laboulbenia_systenae_D._Haelew_1342b_MN394857:0.0000022733,Laboulbenia_systenae_D._Haelew_1342c_MN394858:0.0000022733)92.1/100:0.0943271320)72.9/85:0.1345556099,Laboulbenia_sp._isolate_D._Haelew._971a:0.0616197671)98.4/96:0.3502478586)84.9/14:0.0278666860,(Laboulbenia_insigninoda_D._Haelew._4202b:0.0010994486,Laboulbenia_insigninoda_D._Haelew._4203a:0.0000022733)100/100:0.2321570040)50.4/9:0.0105789395,((Laboulbenia_galeritae_D._Haelew._4181a:0.0000022733,Laboulbenia_galeritae_D._Haelew._4182b:0.0000022733)88.8/100:0.0461927929,Laboulbenia_perplexa_D._Haelew._4195c:0.0755423516)97.7/95:0.1315336536)95.4/23:0.0897087110,(((((Laboulbenia_bradycelli_D._Haelew._5564a:0.0000028298,Laboulbenia_bradycelli_D._Haelew._5903a:0.0006878464)97.3/97:0.0349508076,Laboulbenia_benjaminii_D._Haelew._3758a:0.0083950781)87.4/94:0.0424358271,(Laboulbenia_stenolophi_D._Haelew._6766a:0.0014473662,Laboulbenia_anoplogenii_D._Haelew._4479b:0.0000026110)100/100:0.3327889169)61.1/58:0.0221394817,Laboulbenia_pterostichi_D._Haelew._4678b:0.1337832034)99.9/92:0.0880163186,(Laboulbenia_eubradycelli_D._Haelew._4093a:0.0024289336,Laboulbenia_eubradycelli_D._Haelew._4196b:0.0000022733)100/98:0.1244033045)76.9/30:0.0309204418)42.3/3:0.0046682617,(((Laboulbenia_bruchii_D._Haelew._1346b:0.1168431243,Laboulbenia_sp._D._Haelew._967a:0.3999536834)100/92:0.4132529003,Laboulbenia_hyalopoda_D._Haelew._3755a:0.1773482490)79/19:0.0195117561,Laboulbenia_casnoniae_D._Haelew._1746a:0.1438345155)83.5/11:0.0361923356)75.4/1:0.0058269941,(Laboulbenia_cf._disonichae_D._Haelew._4194b:0.5591523786,Laboulbenia_temperei_D._Haelew._3962c:0.6832352600)27.9/15:0.0344806722)89.6/7:0.0187590188,(((((Laboulbenia_collae_D._Haelew_1456b_MN394845:0.0014236721,Laboulbenia_collae_D._Haelew_1461b_MN397131:0.0000022733)0/48:0.0000029639,((Laboulbenia_collae_D._Haelew._4308b:0.0014538843,Laboulbenia_collae_D._Haelew._3038a:0.0000022733)0/36:0.0000025088,Laboulbenia_collae_D._Haelew._6765a:0.0014438518)0/3:0.0000025649)0/2:0.0000020149,(((Laboulbenia_collae_D._Haelew_1461a_MN397130:0.0007217748,Laboulbenia_collae_D._Haelew._4101b:0.0000022733)0/27:0.0000021535,Laboulbenia_collae_D._Haelew._3038b:0.0000022733)0/29:0.0000023624,Laboulbenia_collae_D._Haelew_1456a_MN394844:0.0000022733)0/4:0.0000021209)100/99:0.2362489693,((((((Laboulbenia_flagellata_D._Haelew_1454a:0.0000022733,((((Laboulbenia_flagellata_D._Haelew_1454b:0.0000028524,(Laboulbenia_flagellata_D._Haelew._3966a:0.0000022733,(Laboulbenia_flagellata_D._Haelew._4101a:0.0018642224,Laboulbenia_flagellata_D._Haelew_1458a:0.0000022733)0/40:0.0000021286)0/62:0.0000029370)91.3/62:0.0008771118,(Laboulbenia_sylvatica_D._Haelew._6847a:0.0017988594,Laboulbenia_flagellata_D._Haelew._4099a:0.0020890056)0/13:0.0000023134)0/5:0.0000029653,Laboulbenia_flagellata_D._Haelew._5649a:0.0000022733)0/4:0.0000028672,Laboulbenia_flagellata_D._Haelew._6517a:0.0000022733)0/2:0.0000021347)100/95:0.0366794142,(((((((((((Laboulbenia_flagellata_D._Haelew_1457b:0.0016420329,Laboulbenia_flagellata_D._Haelew_1457a:0.0000022733)0/14:0.0000029512,((Laboulbenia_flagellata_D._Haelew._3321c:0.0000022733,Laboulbenia_flagellata_D._Haelew._5729a:0.0018960498)0/7:0.0000021469,Laboulbenia_flagellata_D._Haelew._3321d:0.0000022733)0/11:0.0000027473)78.6/42:0.0037783046,Laboulbenia_flagellata_H85-1_KY350538:0.0000022733)52.1/34:0.0011846210,Laboulbenia_flagellata_D._Haelew._5711a:0.0185139446)0/2:0.0000020485,Laboulbenia_flagellata_D._Haelew._5755a:0.0000022733)0/1:0.0000025596,Laboulbenia_flagellata_D._Haelew._5354a:0.0000022733)0/1:0.0000020910,Laboulbenia_flagellata_D._Haelew._4733a:0.0000029376)0/3:0.0000023571,((((Laboulbenia_flagellata_D._Haelew._5712a:0.0000020759,Laboulbenia_flagellata_D._Haelew._5576a:0.0243673592)72.4/58:0.0021344741,Laboulbenia_flagellata_D._Haelew._7308a:0.0000022733)92.6/80:0.0096898096,Laboulbenia_flagellata_D._Haelew._7308b:0.0000022677)97.6/97:0.0171612691,(Laboulbenia_flagellata_D._Haelew._4538a:0.0000025963,Laboulbenia_flagellata_E11T11_MT703824:0.0000020857)83.7/65:0.0037633227)75.2/36:0.0013614787)0/8:0.0000024033,Laboulbenia_flagellata_D._Haelew_1457c:0.0000022610)0/8:0.0046863223,Laboulbenia_flagellata_D._Haelew._6770b:0.0000022733)0/24:0.0000015851,(((Laboulbenia_flagellata_D._Haelew._4480a:0.0077982041,((Laboulbenia_flagellata_D._Haelew._6617b:0.0000024053,Laboulbenia_flagellata_isolate_E13T1_MT703825:0.0085797238)0/88:0.0000020310,Laboulbenia_flagellata_D._Haelew._6617a:0.0000020478)93.8/48:0.0149910697)90.4/54:0.0101821413,(Laboulbenia_elaphri_D._Haelew._5732a:0.0174973569,((Laboulbenia_expectata_D._Haelew._4363a:0.0000022733,Laboulbenia_flagellata_D._Haelew._4483a:0.0000022733)0/86:0.0000027306,Laboulbenia_expectata_D._Haelew._5577a:0.0000022170)99.8/100:0.0268764848)0/23:0.0000027024)77.1/14:0.0027584213,Laboulbenia_flagellata_D._Haelew._5991a:0.0019142549)0/12:0.0000027860)99.6/83:0.0286051036)85.9/64:0.0187972952,(Laboulbenia_flagellata_D._Haelew._3769a:0.0000027174,(Laboulbenia_flagellata_D.Haelew._6788a:0.0000021936,Laboulbenia_flagellata_isolate_E13T11_MT703826:0.0000022733)0/30:0.0000021869)96/87:0.0257901730)99.8/82:0.0549054814,(((Laboulbenia_pseudomasei_D._Haelew._4581a:0.0576732036,(Laboulbenia_pseudomasei_ADK6258:0.0063637328,Laboulbenia_pseudomasei_ADK6418:0.0000022733)0/53:0.0000028046)96.7/45:0.0125608624,Laboulbenia_pseudomasei_ADK6368:0.0000022733)50/43:0.0040048600,(Laboulbenia_rougetii_D._Haelew._4772b:0.0681848812,Laboulbenia_pseudomasei_E13T4:0.0000020101)84.8/44:0.0154673637)44.9/35:0.0154420768)83.8/46:0.0149643440,(((Laboulbenia_elongata_D._Haelew._4179a:0.0284257372,(Laboulbenia_elongata_D._Haelew._4183a:0.0000022733,(Laboulbenia_elongata_D._Haelew._4184a:0.0000022733,Laboulbenia_elongata_D._Haelew._4187b:0.0000022733)0/97:0.0000022733)99.6/100:0.0444717735)98.7/98:0.0398963736,Laboulbenia_magnifica_sp._nov._D._Haelew._4645b:0.0183102140)96.7/94:0.0301599495,(Laboulbenia_sp._D._Haelew._6504a:0.0000028153,Laboulbenia_sp._D._Haelew._6480a:0.0000022733)97.9/99:0.0386697225)82.6/54:0.0120132505)88.5/70:0.0403699515,(Laboulbenia_giardii_D._Haelew._3052a:0.0000025451,(Laboulbenia_giardii_D._Haelew._4154a:0.0000022733,Laboulbenia_giardii_D._Haelew._4170a:0.0000024374)0/88:0.0000026036)100/100:0.1671902923)24.4/28:0.0120998000)58.1/6:0.0163739245,((Laboulbenia_quarantenae_D._Haelew._5696a:0.0000028441,Laboulbenia_quarantenae_E13T12_MT371368:0.0000027901)93.3/98:0.0298444693,Laboulbenia_vulgaris_D._Haelew._5675a:0.0386960271)99.5/92:0.0621338218)79.7/4:0.0130252253)82.7/2:0.0153915677,((((Laboulbenia_anisodactyli_D._Haelew._6787a:0.0064736182,(Laboulbenia_coneglianensis_D._Haelew._6609a:0.0000022733,Laboulbenia_coneglianensis_D._Haelew._6789a:0.0000022733)0/56:0.0000023713)98.9/97:0.0287389007,((Laboulbenia_cf._coneglianensis_D._Haelew._4715a:0.0462444690,Laboulbenia_algerina_D._Haelew._5406a:0.0505340449)86.5/73:0.0170063125,((Laboulbenia_coneglianensis_D._Haelew._3759a:0.0203707013,Laboulbenia_coneglanensis_MG029H_MN394847:0.0000022733)0/61:0.0000020477,Laboulbenia_coneglanensis_MG029G_MN394846:0.0000022733)0/70:0.0000024685)74.7/40:0.0064657629)82.5/57:0.0166194574,Laboulbenia_melanaria_D._Haelew._5353a:0.0607778349)100/88:0.1035852653,(((((((Laboulbenia_notiophili_D._Haelew._3334a:0.0000024447,Laboulbenia_notiophili_D._Haelew._5506a:0.0000022733)80.7/45:0.0017034299,Laboulbenia_notiophili_D._Haelew._6763a:0.0027814865)0/25:0.0000021573,Laboulbenia_notiophili_D._Haelew._5505a:0.0000022733)0/63:0.0008794314,Laboulbenia_notiophili_D._Haelew._4235a:0.0014488173)78.3/63:0.0026119887,(((((Laboulbenia_notiophili_D._Haelew._5356a:0.0000022733,((Laboulbenia_notiophili_D._Haelew._5405a:0.0000025393,Laboulbenia_notiophili_D._Haelew._6003a:0.0000022733)0/57:0.0000025392,(Laboulbenia_notiophili_ADK6360-3:0.0000022733,Laboulbenia_notiophili_ADK6422:0.0000022733)0/65:0.0000022733)0/21:0.0000025539)0/4:0.0000021973,Laboulbenia_notiophili_D._Haelew._5726a:0.0000022733)0/2:0.0000025392,Laboulbenia_notiophili_D._Haelew._5363a:0.0000022733)0/6:0.0000022733,Laboulbenia_notiophili_D._Haelew._5725a:0.0009954948)98.1/95:0.0070283524,(((((Laboulbenia_stilicicola_D._Haelew._4057a:0.0026646492,Laboulbenia_stilicicola_D._Haelew._4057c:0.0000022733)0/26:0.0000023711,Laboulbenia_stilicicola_D._Haelew._5723a:0.0000022733)0/25:0.0000027396,Laboulbenia_stilicicola_D._Haelew._5724a:0.0000022733)0/57:0.0000028325,Laboulbenia_stilicicola_D._Haelew_1467a_MN394856:0.0000027464)89.4/65:0.0052145728,Laboulbenia_metableti_D._Haelew._4573a:0.0050814696)17/20:0.0010046333)0/15:0.0000025980)82.2/49:0.0017582763,((Laboulbenia_notiophili_D._Haelew._4193a:0.0000023833,Laboulbenia_notiophili_D._Haelew._4728a:0.0000022733)0/35:0.0000029454,Laboulbenia_notiophili_D._Haelew._4476a:0.0000022733)0/50:0.0000021980)82/73:0.0378315321,Laboulbenia_calathi_D._Haelew._1007a:0.0390694761)91.6/82:0.0798555372)99.9/83:0.1041319738)79.3/1:0.0096334364,(((((Laboulbenia_cristata_D._Haelew._3770a:0.0036386783,((Laboulbenia_cristata_D._Haelew._3970a:0.0000022733,(Laboulbenia_cristata_D._Haelew._3970b:0.0000022733,Laboulbenia_cristata_D._Haelew._3970d:0.0000022733)0/69:0.0000022733)96.9/99:0.0071840479,((Laboulbenia_cristata_D._Haelew._5713c:0.0000022733,Laboulbenia_cristata_D._Haelew._6790a:0.0000024324)86.9/94:0.0028046569,((Laboulbenia_cristata_D._Haelew._6624a:0.0000027414,Laboulbenia_cristata_D._Haelew._6625a:0.0000022733)0/99:0.0000027412,Laboulbenia_cristata_D._Haelew._6623a:0.0000022733)88/74:0.0028240953)0/26:0.0000022727)61.4/57:0.0014826215)93.8/93:0.1213835691,Laboulbenia_diopsidis_D._Haelew_1254a_MN394848:0.2005677862)100/99:0.3812593715,Laboulbenia_sp_D._Haelew._7179a:0.5297455870)53.8/10:0.0189972162,((Laboulbenia_ophoni_D._Haelew._4083a:0.0000021936,Laboulbenia_ophoni_D._Haelew._4714a:0.0000022733)98.1/100:0.0289559751,Laboulbenia_sp._D._Haelew._4256a:0.0180865567)98.8/93:0.0838038779)74.7/9:0.0090432894,((((((Laboulbenia_fasciculata_D._Haelew._3044a:0.0000024932,Laboulbenia_fasciculata_D._Haelew._5902a:0.0000022733)0/100:0.0000024679,Laboulbenia_fasciculata_ex_Patrobus_atrorufus_ADK6261:0.0000023229)99.9/100:0.0421304843,(Laboulbenia_fasciculata_D._Haelew._3045a:0.0000021845,Laboulbenia_fasciculata_f_omophroni_D._Haelew._5756a:0.0000022733)96.9/100:0.0301464918)100/98:0.2977257906,((Laboulbenia_bicornis_D._Haelew._1229b:0.0000022733,Laboulbenia_bicornis_D._Haelew._4333a:0.0000022733)100/100:0.2816589403,(Laboulbenia_gyrinicola_D._Haelew._4489a:0.0000022733,Laboulbenia_gyrinicola_D._Haelew._4489b:0.0077614996)95.3/100:0.1198752291)99.6/99:0.2784193385)90.1/56:0.0781157062,((Laboulbenia_inflata_D._Haelew._6786a:0.0000022937,Laboulbenia_sp._D._Haelew._6574a:0.0000022733)88.2/100:0.0174808280,(((Laboulbenia_philonthi_D._Haelew._6518a:0.0000022733,Laboulbenia_philonthi_D._Haelew._6622a:0.0000021345)0/100:0.0198342066,Laboulbenia_philonthi_MG155:0.0000022733)0/85:0.0000025249,Laboulbenia_philonthi_D._Haelew._6604a:0.0498576074)99.8/87:0.0669943307)99.3/91:0.1223735317)99/54:0.1322776893,(((Laboulbenia_argutoris_D._Haelew._3035a:0.0017787356,Laboulbenia_aubryi_D._Haelew._3756a:0.0000022624)0/62:0.0000024411,Laboulbenia_argutoris_D._Haelew._4095a:0.0000022733)100/72:0.0017744090,Laboulbenia_argutoris_D._Haelew._4465b:0.0000022966)100/99:0.1803613036)87.2/15:0.0463025012)87.4/8:0.0167116871)72.1/12:0.0041746089,((((Laboulbenia_elaphricola_D._Haelew._4103a:0.0180834734,(Laboulbenia_vulgaris_D._Haelew._5689a:0.0000022733,Laboulbenia_vulgaris_D._Haelew._5690a:0.0000022733)95.1/100:0.0222956524)100/100:0.0808179687,(Laboulbenia_thaxteri_D._Haelew._3982d:0.0000022733,(Laboulbenia_thaxteri_D._Haelew._6762a:0.0002610283,Laboulbenia_thaxteri_D._Haelew._4064a:0.0074464662)100/65:0.0037022455)100/100:0.1384482507)67.8/50:0.0283798085,(Laboulbenia_vulgaris_D._Haelew._5347b:0.0017832854,(Laboulbenia_vulgaris_D._Haelew._5702a:0.0063790059,Laboulbenia_vulgaris_D._Haelew._4711a:0.0000022733)0/76:0.0000012648)100/100:0.1243652429)90.7/49:0.0334117727,(((((Laboulbenia_kobilae_D._Haelew._6549a:0.0018995672,Laboulbenia_kobilae_D._Haelew._6553a:0.0008781396)95.3/100:0.0049536439,((Laboulbenia_kobilae_D._Haelew._6553d:0.0000022733,(Laboulbenia_shanorii_D._Haelew._6554a:0.0000022733,Laboulbenia_shanorii_D._Haelew._7154a:0.0025415198)0/38:0.0000027562)77.5/63:0.0011941150,(Laboulbenia_shanorii_D._Haelew._6551a:0.0347805431,Laboulbenia_shanorii_D._Haelew._6551b:0.0159924633)96/98:0.0057444085)71.9/55:0.0005288603)100/98:0.0416395714,((((((Laboulbenia_nebriae_D._Haelew._5706a:0.0036185696,((Laboulbenia_sp_D._Haelew._5707a:0.0028160120,(((((Laboulbenia_vulgaris_D._Haelew._5727a:0.0000028355,Laboulbenia_vulgaris_D._Haelew._4231b:0.0033973330)0/12:0.0000013685,Laboulbenia_vulgaris_D._Haelew._3776b:0.0000022733)0/4:0.0000014852,Laboulbenia_vulgaris_D._Haelew._3774a:0.0000022733)0/5:0.0000018467,Laboulbenia_vulgaris_D._Haelew._4375a:0.0000022733)0/23:0.0006834457,Laboulbenia_vulgaris_D._Haelew._5728a:0.0000022733)0/5:0.0000011973)0/13:0.0006129449,Laboulbenia_vulgaris_D.Haelew._6636a:0.0000022733)0/14:0.0000012754)0/18:0.0066939514)0/4:0.0000023035,((Laboulbenia_sp_D._Haelew._5705a:0.0000022733,Laboulbenia_sp_D._Haelew._5705c:0.0000025952)0/100:0.0000028860,Laboulbenia_vulgaris_D._Haelew._5714a:0.0000022847)97.4/51:0.0190040394)94.6/5:0.0106925512,(((Laboulbenia_vulgaris_D._Haelew_1455a_MN397135:0.0000022733,Laboulbenia_vulgaris_D._Haelew_1455b_MN397136:0.0000022733)0/50:0.0000020397,Laboulbenia_vulgaris_D._Haelew_1459a_MN397137:0.0000028381)0/55:0.0000029078,((((Laboulbenia_vulgaris_D._Haelew._5688a:0.0022738012,(Laboulbenia_vulgaris_ADK5557:0.0000022733,Laboulbenia_vulgaris_E11T6_MT703823:0.0066097622)84.8/42:0.0065651219)0/1:0.0000021692,Laboulbenia_vulgaris_E0T6_MT703821:0.0000024987)0/1:0.0000021105,Laboulbenia_vulgaris_E10T2_MT703822:0.0066117824)0/2:0.0000020182,Laboulbenia_vulgaris_D._Haelew_1460a_MN397138:0.0000022733)0/0:0.0000020593)100/4:0.0382944710)35.2/18:0.0014222168,(Laboulbenia_sp_D._Haelew._5710a:0.0566342786,(((Laboulbenia_vulgaris_D._Haelew._6515a:0.0021067400,Laboulbenia_vulgaris_D._Haelew._6515b:0.0000020396)0/53:0.0000025946,Laboulbenia_vulgaris_D._Haelew._6516a:0.0000022733)99.3/92:0.0459253263,Laboulbenia_vulgaris_D._Haelew._3069a:0.0305454960)0/55:0.0000028630)91/32:0.0095488411)99.1/70:0.0222405175,(((((((Laboulbenia_vulgaris_D._Haelew._5650a:0.0000022733,Laboulbenia_vulgaris_D._Haelew._5664a:0.0000022733)0/66:0.0000020397,Laboulbenia_vulgaris_D._Haelew._5667a:0.0000022733)0/66:0.0000022733,Laboulbenia_vulgaris_D._Haelew._5654a:0.0000022733)0/66:0.0000020397,Laboulbenia_vulgaris_D._Haelew._3777a:0.0000022733)0/80:0.0000021530,Laboulbenia_vulgaris_D._Haelew._5697a:0.0000022733)98.9/97:0.0215754514,((Laboulbenia_vulgaris_D._Haelew._6635a:0.0019635795,Laboulbenia_vulgaris_D._Haelew._3775a:0.0061891676)82.9/93:0.0059781166,Laboulbenia_vulgaris_D._Haelew._7184a:0.0109334461)99.3/95:0.0188072107)72.7/60:0.0021576680,Laboulbenia_vulgaris_D._Haelew._6840a:0.0205196237)98.8/92:0.0183818443)97.3/72:0.0196636037)89.7/70:0.0110864307,Laboulbenia_vulgaris_D._Haelew._5716a:0.1203029508)95.8/73:0.0263802747,((Laboulbenia_murmanica_D._Haelew._4334a:0.0059854103,(((((Laboulbenia_murmanica_D._Haelew._5603a:0.0000022733,Laboulbenia_murmanica_D._Haelew._5617a:0.0000022733)0/76:0.0000022733,Laboulbenia_murmanica_D._Haelew._5619a:0.0000022733)0/50:0.0000022733,Laboulbenia_murmanica_D._Haelew._5631a:0.0000022733)0/22:0.0000022733,Laboulbenia_murmanica_D._Haelew._5636a:0.0000022733)0/80:0.0000022733,Laboulbenia_murmanica_D._Haelew._5622a:0.0000022733)88/89:0.0070149894)100/99:0.0926524062,(Laboulbenia_sp_D._Haelew._5708a:0.1606026386,Laboulbenia_vulgaris_D._Haelew._5709a:0.1335689403)44.4/54:0.0159047196)48/23:0.0065549052)82.6/29:0.0170542580)96.2/53:0.0245689472)99/70:0.0703023666,((((((((Laboulbenia_pedicellata_D._Haelew._4173a:0.0000021475,Laboulbenia_pedicellata_D._Haelew._4173b:0.0000025048)88.7/100:0.0272774527,Laboulbenia_pedicellata_D._Haelew._3061a:0.0076281447)89.2/74:0.0258194956,(((Laboulbenia_pedicellata_D._Haelew._5700a:0.0000022733,Laboulbenia_pedicellata_D._Haelew._6565a:0.0000027414)0/100:0.0000024465,Laboulbenia_pedicellata_D._Haelew._5719a:0.0000022733)0/85:0.0000029965,Laboulbenia_pedicellata_D._Haelew._5053b:0.0000029033)96.4/89:0.0337338212)0/40:0.0000027128,(Laboulbenia_pedicellata_D._Haelew._3230b:0.0153684144,((Laboulbenia_pedicellata_D._Haelew._5644a:0.0000024730,Laboulbenia_pedicellata_H84-1_KY350537:0.0000022733)94.1/75:0.0130434477,Laboulbenia_pedicellata_ADK6252:0.0000022733)0/18:0.0000021300)90.7/60:0.0130644564)92.4/48:0.0236341350,Laboulbenia_pedicellata_D._Haelew._5676a:0.0464639996)96.3/87:0.0389772394,Laboulbenia_pedicellata_D._Haelew._7177a:0.0970919319)93.5/82:0.0313658135,(((Laboulbenia_pedicellata_D._Haelew._5699a:0.0000026985,((Laboulbenia_pedicellata_D._Haelew._4383a:0.0000022733,Laboulbenia_pedicellata_D._Haelew._5348b:0.0000011974)0/65:0.0000020764,Laboulbenia_pedicellata_D._Haelew._4392a:0.0000022733)100/74:0.0016830699)100/99:0.0669226939,(Laboulbenia_pedicellata_D._Haelew._5703a:0.0000022733,Laboulbenia_pedicellata_D._Haelew._5704a:0.0000022733)100/100:0.0938842182)90.5/92:0.0242913665,Laboulbenia_pedicellata_D._Haelew._3062a:0.2118189458)58.2/57:0.0219933454)6.4/18:0.0153541210,Laboulbenia_pedicellata_D._Haelew._5715a:0.0647239637)100/87:0.1417895180)84.7/69:0.0570370377,(((Laboulbenia_clivinalis_D._Haelew._3976a:0.0083052610,Laboulbenia_clivinalis_D._Haelew._3037a:0.0000022733)77.2/66:0.0025250148,Laboulbenia_clivinalis_D._Haelew._5568a:0.0030841545)99.9/99:0.0955354876,((Laboulbenia_littoralis_ADK5159:0.0000026864,(Laboulbenia_littoralis_D._Haelew._5585a:0.0000022733,Laboulbenia_littoralis_D._Haelew._5609a:0.0000022733)86.4/100:0.0023958311)89.3/96:0.0085208529,(Laboulbenia_slackensis_D._Haelew._4155a:0.0000027167,(Laboulbenia_slackensis_D._Haelew._4128a:0.0016322349,Laboulbenia_slackensis_D._Haelew._4131a:0.0000022733)0/99:0.0000026564)93.3/99:0.0092917983)100/93:0.0983462846)88.6/81:0.0422736380)83/75:0.1728787569,Botryandromyces_ornatus_AW821:0.1484124279);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -34010.583895
+Robinson-Foulds distance between ML tree and consensus tree: 112
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---Botryandromyces_heteroceri_D._Haelew._4197b
+|
+|                                                      +-----------------------------Hesperomyces_parexochomi_D._Haelew._1465b
+|                                   +------------------| (100)
+|                                   |                  +------------------------Nycteromyces_streblidinus_D._Haelew._1324e
+|                             +-----| (58)
+|                             |     |              +----------Eucantharomyces_egae_LG359
+|                             |     +--------------| (98)
+|                             |                    +---Misgomyces_dyschirii_LG487
+|                          +--| (23)
+|                          |  |        +--Laboulbenia_insigninoda_D._Haelew._4202b
+|                          |  |     +--| (100)
+|                          |  |     |  +--Laboulbenia_insigninoda_D._Haelew._4203a
+|                          |  |  +--| (18)
+|                          |  |  |  |           +--Laboulbenia_cf._dorstii_D._Haelew._4194c
+|                          |  |  |  |        +--| (59)
+|                          |  |  |  |        |  +--Laboulbenia_sp._D._Haelew._1113d
+|                          |  |  |  |     +--| (85)
+|                          |  |  |  |     |  |  +--Laboulbenia_systenae_D._Haelew_1342b_MN394857
+|                          |  |  |  |     |  +--| (100)
+|                          |  |  |  |     |     +--Laboulbenia_systenae_D._Haelew_1342c_MN394858
+|                          |  |  |  |  +--| (96)
+|                          |  |  |  |  |  +--Laboulbenia_sp._isolate_D._Haelew._971a
+|                          |  |  |  +--| (25)
+|                          |  |  |     |     +--Laboulbenia_pheropsophi_D._Haelew._1009b
+|                          |  |  |     |  +--| (100)
+|                          |  |  |     |  |  +--Laboulbenia_pheropsophi_D._Haelew._1009a
+|                          |  |  |     +--| (21)
+|                          |  |  |        |     +--Laboulbenia_spissa_nom._prov._D._Haelew._4199c
+|                          |  |  |        |  +--| (89)
+|                          |  |  |        |  |  +--Laboulbenia_spissa_nom._prov._D._Haelew._4199d
+|                          |  |  |        +--| (100)
+|                          |  |  |           +--Laboulbenia_spissa_nom._prov._D._Haelew._4199e
+|                          |  +--| (26)
+|                          |     |     +--Laboulbenia_galeritae_D._Haelew._4181a
+|                          |     |  +--| (100)
+|                          |     |  |  +--Laboulbenia_galeritae_D._Haelew._4182b
+|                          |     +--| (95)
+|                          |        +--Laboulbenia_perplexa_D._Haelew._4195c
+|                       +--| (5)
+|                       |  +---Laboulbenia_cf._disonichae_D._Haelew._4194b
+|                    +--| (2)
+|                    |  |              +--Laboulbenia_bradycelli_D._Haelew._5564a
+|                    |  |           +--| (97)
+|                    |  |           |  +--Laboulbenia_bradycelli_D._Haelew._5903a
+|                    |  |        +--| (94)
+|                    |  |        |  +--Laboulbenia_benjaminii_D._Haelew._3758a
+|                    |  |     +--| (58)
+|                    |  |     |  |  +--Laboulbenia_stenolophi_D._Haelew._6766a
+|                    |  |     |  +--| (100)
+|                    |  |     |     +--Laboulbenia_anoplogenii_D._Haelew._4479b
+|                    |  |  +--| (92)
+|                    |  |  |  +--Laboulbenia_pterostichi_D._Haelew._4678b
+|                    |  +--| (30)
+|                    |     |  +--Laboulbenia_eubradycelli_D._Haelew._4093a
+|                    |     +--| (98)
+|                    |        +--Laboulbenia_eubradycelli_D._Haelew._4196b
+|                 +--| (7)
+|                 |  |        +--Laboulbenia_bruchii_D._Haelew._1346b
+|                 |  |     +--| (92)
+|                 |  |     |  +--Laboulbenia_sp._D._Haelew._967a
+|                 |  |  +--| (24)
+|                 |  |  |  +----Laboulbenia_temperei_D._Haelew._3962c
+|                 |  +--| (9)
+|                 |     |  +--Laboulbenia_hyalopoda_D._Haelew._3755a
+|                 |     +--| (24)
+|                 |        +--Laboulbenia_casnoniae_D._Haelew._1746a
+|              +--| (2)
+|              |  |                 +--Laboulbenia_collae_D._Haelew_1456b_MN394845
+|              |  |              +--| (48)
+|              |  |              |  +--Laboulbenia_collae_D._Haelew_1461b_MN397131
+|              |  |           +--| (27)
+|              |  |           |  +--Laboulbenia_collae_D._Haelew_1456a_MN394844
+|              |  |        +--| (49)
+|              |  |        |  |        +--Laboulbenia_collae_D._Haelew_1461a_MN397130
+|              |  |        |  |     +--| (27)
+|              |  |        |  |     |  +--Laboulbenia_collae_D._Haelew._4101b
+|              |  |        |  |  +--| (29)
+|              |  |        |  |  |  +--Laboulbenia_collae_D._Haelew._3038b
+|              |  |        |  +--| (10)
+|              |  |        |     |  +--Laboulbenia_collae_D._Haelew._4308b
+|              |  |        |     +--| (36)
+|              |  |        |        +--Laboulbenia_collae_D._Haelew._3038a
+|              |  |     +--| (99)
+|              |  |     |  +--Laboulbenia_collae_D._Haelew._6765a
+|              |  |  +--| (14)
+|              |  |  |  |     +--Laboulbenia_quarantenae_D._Haelew._5696a
+|              |  |  |  |  +--| (98)
+|              |  |  |  |  |  +--Laboulbenia_quarantenae_E13T12_MT371368
+|              |  |  |  +--| (92)
+|              |  |  |     +--Laboulbenia_vulgaris_D._Haelew._5675a
+|              |  +--| (4)
+|              |     |                             +--Laboulbenia_flagellata_D._Haelew_1454a
+|              |     |                          +--| (39)
+|              |     |                          |  |  +--Laboulbenia_flagellata_D._Haelew_1454b
+|              |     |                          |  +--| (62)
+|              |     |                          |     |  +--Laboulbenia_flagellata_D._Haelew._3966a
+|              |     |                          |     +--| (62)
+|              |     |                          |        |  +--Laboulbenia_flagellata_D._Haelew._4101a
+|              |     |                          |        +--| (40)
+|              |     |                          |           +--Laboulbenia_flagellata_D._Haelew_1458a
+|              |     |                       +--| (39)
+|              |     |                       |  +--Laboulbenia_flagellata_D._Haelew._5649a
+|              |     |                    +--| (40)
+|              |     |                    |  +--Laboulbenia_flagellata_D._Haelew._6517a
+|              |     |                 +--| (60)
+|              |     |                 |  +--Laboulbenia_flagellata_D._Haelew._4099a
+|              |     |              +--| (95)
+|              |     |              |  +--Laboulbenia_sylvatica_D._Haelew._6847a
+|              |     |           +--| (64)
+|              |     |           |  |                             +--Laboulbenia_flagellata_D._Haelew_1457b
+|              |     |           |  |                          +--| (42)
+|              |     |           |  |                          |  |     +--Laboulbenia_flagellata_D._Haelew._3321c
+|              |     |           |  |                          |  |  +--| (34)
+|              |     |           |  |                          |  |  |  +--Laboulbenia_flagellata_D._Haelew._3321d
+|              |     |           |  |                          |  +--| (24)
+|              |     |           |  |                          |     |  +--Laboulbenia_flagellata_D._Haelew._5729a
+|              |     |           |  |                          |     +--| (18)
+|              |     |           |  |                          |        +--Laboulbenia_flagellata_D._Haelew_1457a
+|              |     |           |  |                       +--| (34)
+|              |     |           |  |                       |  +--Laboulbenia_flagellata_H85-1_KY350538
+|              |     |           |  |                    +**| (11)
+|              |     |           |  |                    |  +--Laboulbenia_flagellata_D._Haelew_1457c
+|              |     |           |  |                 +--| (8)
+|              |     |           |  |                 |  +--Laboulbenia_flagellata_D._Haelew._6770b
+|              |     |           |  |              +--| (6)
+|              |     |           |  |              |  |           +--Laboulbenia_flagellata_D._Haelew._5712a
+|              |     |           |  |              |  |        +--| (58)
+|              |     |           |  |              |  |        |  +--Laboulbenia_flagellata_D._Haelew._5576a
+|              |     |           |  |              |  |     +--| (80)
+|              |     |           |  |              |  |     |  +--Laboulbenia_flagellata_D._Haelew._7308a
+|              |     |           |  |              |  |  +--| (97)
+|              |     |           |  |              |  |  |  +--Laboulbenia_flagellata_D._Haelew._7308b
+|              |     |           |  |              |  +--| (36)
+|              |     |           |  |              |     |  +--Laboulbenia_flagellata_D._Haelew._4538a
+|              |     |           |  |              |     +--| (65)
+|              |     |           |  |              |        +--Laboulbenia_flagellata_E11T11_MT703824
+|              |     |           |  |           +--| (16)
+|              |     |           |  |           |  |     +--Laboulbenia_flagellata_D._Haelew._4733a
+|              |     |           |  |           |  |  +--| (7)
+|              |     |           |  |           |  |  |  +--Laboulbenia_flagellata_D._Haelew._5354a
+|              |     |           |  |           |  +--| (4)
+|              |     |           |  |           |     +--Laboulbenia_flagellata_D._Haelew._5755a
+|              |     |           |  |        +--| (24)
+|              |     |           |  |        |  +--Laboulbenia_flagellata_D._Haelew._5711a
+|              |     |           |  |     +--| (7)
+|              |     |           |  |     |  +--Laboulbenia_flagellata_D._Haelew._5991a
+|              |     |           |  |  +--| (14)
+|              |     |           |  |  |  |  +--Laboulbenia_flagellata_D._Haelew._4480a
+|              |     |           |  |  |  +--| (54)
+|              |     |           |  |  |     |     +--Laboulbenia_flagellata_D._Haelew._6617b
+|              |     |           |  |  |     |  +--| (88)
+|              |     |           |  |  |     |  |  +--Laboulbenia_flagellata_isolate_E13T1_MT703825
+|              |     |           |  |  |     +--| (48)
+|              |     |           |  |  |        +--Laboulbenia_flagellata_D._Haelew._6617a
+|              |     |           |  +--| (83)
+|              |     |           |     |  +--Laboulbenia_elaphri_D._Haelew._5732a
+|              |     |           |     +--| (23)
+|              |     |           |        |     +--Laboulbenia_expectata_D._Haelew._4363a
+|              |     |           |        |  +--| (86)
+|              |     |           |        |  |  +--Laboulbenia_flagellata_D._Haelew._4483a
+|              |     |           |        +--| (100)
+|              |     |           |           +--Laboulbenia_expectata_D._Haelew._5577a
+|              |     |        +--| (82)
+|              |     |        |  |     +--Laboulbenia_flagellata_D._Haelew._3769a
+|              |     |        |  |  +--| (35)
+|              |     |        |  |  |  +--Laboulbenia_flagellata_isolate_E13T11_MT703826
+|              |     |        |  +--| (87)
+|              |     |        |     +--Laboulbenia_flagellata_D.Haelew._6788a
+|              |     |     +--| (46)
+|              |     |     |  |           +--Laboulbenia_pseudomasei_D._Haelew._4581a
+|              |     |     |  |        +--| (45)
+|              |     |     |  |        |  |  +--Laboulbenia_pseudomasei_ADK6258
+|              |     |     |  |        |  +--| (53)
+|              |     |     |  |        |     +--Laboulbenia_pseudomasei_ADK6418
+|              |     |     |  |     +--| (43)
+|              |     |     |  |     |  +--Laboulbenia_pseudomasei_ADK6368
+|              |     |     |  |  +--| (44)
+|              |     |     |  |  |  +--Laboulbenia_pseudomasei_E13T4
+|              |     |     |  +--| (35)
+|              |     |     |     +--Laboulbenia_rougetii_D._Haelew._4772b
+|              |     |  +--| (70)
+|              |     |  |  |        +--Laboulbenia_elongata_D._Haelew._4179a
+|              |     |  |  |     +--| (98)
+|              |     |  |  |     |  |  +--Laboulbenia_elongata_D._Haelew._4183a
+|              |     |  |  |     |  +--| (100)
+|              |     |  |  |     |     |  +--Laboulbenia_elongata_D._Haelew._4184a
+|              |     |  |  |     |     +--| (97)
+|              |     |  |  |     |        +--Laboulbenia_elongata_D._Haelew._4187b
+|              |     |  |  |  +--| (94)
+|              |     |  |  |  |  +--Laboulbenia_magnifica_sp._nov._D._Haelew._4645b
+|              |     |  |  +--| (54)
+|              |     |  |     |  +--Laboulbenia_sp._D._Haelew._6504a
+|              |     |  |     +--| (99)
+|              |     |  |        +--Laboulbenia_sp._D._Haelew._6480a
+|              |     +--| (28)
+|              |        |  +--Laboulbenia_giardii_D._Haelew._3052a
+|              |        +--| (100)
+|              |           |  +--Laboulbenia_giardii_D._Haelew._4154a
+|              |           +--| (88)
+|              |              +--Laboulbenia_giardii_D._Haelew._4170a
+|           +--| (1)
+|           |  |           +--Laboulbenia_cristata_D._Haelew._3770a
+|           |  |        +--| (93)
+|           |  |        |  |     +--Laboulbenia_cristata_D._Haelew._3970a
+|           |  |        |  |  +--| (99)
+|           |  |        |  |  |  |  +--Laboulbenia_cristata_D._Haelew._3970b
+|           |  |        |  |  |  +--| (69)
+|           |  |        |  |  |     +--Laboulbenia_cristata_D._Haelew._3970d
+|           |  |        |  +--| (57)
+|           |  |        |     |     +--Laboulbenia_cristata_D._Haelew._5713c
+|           |  |        |     |  +--| (94)
+|           |  |        |     |  |  +--Laboulbenia_cristata_D._Haelew._6790a
+|           |  |        |     +--| (26)
+|           |  |        |        |     +--Laboulbenia_cristata_D._Haelew._6624a
+|           |  |        |        |  +--| (99)
+|           |  |        |        |  |  +--Laboulbenia_cristata_D._Haelew._6625a
+|           |  |        |        +--| (74)
+|           |  |        |           +--Laboulbenia_cristata_D._Haelew._6623a
+|           |  |     +--| (99)
+|           |  |     |  +--Laboulbenia_diopsidis_D._Haelew_1254a_MN394848
+|           |  |  +--| (9)
+|           |  |  |  |                 +--Laboulbenia_fasciculata_D._Haelew._3044a
+|           |  |  |  |              +--| (100)
+|           |  |  |  |              |  +--Laboulbenia_fasciculata_D._Haelew._5902a
+|           |  |  |  |           +--| (100)
+|           |  |  |  |           |  +--Laboulbenia_fasciculata_ex_Patrobus_atrorufus_ADK6261
+|           |  |  |  |        +--| (98)
+|           |  |  |  |        |  |  +--Laboulbenia_fasciculata_D._Haelew._3045a
+|           |  |  |  |        |  +--| (100)
+|           |  |  |  |        |     +--Laboulbenia_fasciculata_f_omophroni_D._Haelew._5756a
+|           |  |  |  |     +--| (56)
+|           |  |  |  |     |  |     +--Laboulbenia_bicornis_D._Haelew._1229b
+|           |  |  |  |     |  |  +--| (100)
+|           |  |  |  |     |  |  |  +--Laboulbenia_bicornis_D._Haelew._4333a
+|           |  |  |  |     |  +--| (99)
+|           |  |  |  |     |     |  +--Laboulbenia_gyrinicola_D._Haelew._4489a
+|           |  |  |  |     |     +--| (100)
+|           |  |  |  |     |        +--Laboulbenia_gyrinicola_D._Haelew._4489b
+|           |  |  |  |  +--| (54)
+|           |  |  |  |  |  |     +--Laboulbenia_inflata_D._Haelew._6786a
+|           |  |  |  |  |  |  +--| (100)
+|           |  |  |  |  |  |  |  +--Laboulbenia_sp._D._Haelew._6574a
+|           |  |  |  |  |  +--| (91)
+|           |  |  |  |  |     |        +--Laboulbenia_philonthi_D._Haelew._6518a
+|           |  |  |  |  |     |     +--| (100)
+|           |  |  |  |  |     |     |  +--Laboulbenia_philonthi_D._Haelew._6622a
+|           |  |  |  |  |     |  +--| (85)
+|           |  |  |  |  |     |  |  +--Laboulbenia_philonthi_MG155
+|           |  |  |  |  |     +--| (87)
+|           |  |  |  |  |        +--Laboulbenia_philonthi_D._Haelew._6604a
+|           |  |  |  +--| (15)
+|           |  |  |     |        +--Laboulbenia_argutoris_D._Haelew._3035a
+|           |  |  |     |     +--| (62)
+|           |  |  |     |     |  +--Laboulbenia_aubryi_D._Haelew._3756a
+|           |  |  |     |  +--| (72)
+|           |  |  |     |  |  +--Laboulbenia_argutoris_D._Haelew._4095a
+|           |  |  |     +--| (99)
+|           |  |  |        +--Laboulbenia_argutoris_D._Haelew._4465b
+|           |  +--| (8)
+|           |     |  +---Laboulbenia_sp_D._Haelew._7179a
+|           |     +--| (22)
+|           |        |     +--Laboulbenia_ophoni_D._Haelew._4083a
+|           |        |  +--| (100)
+|           |        |  |  +--Laboulbenia_ophoni_D._Haelew._4714a
+|           |        +--| (93)
+|           |           +--Laboulbenia_sp._D._Haelew._4256a
+|        +--| (12)
+|        |  |           +--Laboulbenia_anisodactyli_D._Haelew._6787a
+|        |  |        +--| (97)
+|        |  |        |  |  +--Laboulbenia_coneglianensis_D._Haelew._6609a
+|        |  |        |  +--| (56)
+|        |  |        |     +--Laboulbenia_coneglianensis_D._Haelew._6789a
+|        |  |     +--| (57)
+|        |  |     |  |     +--Laboulbenia_cf._coneglianensis_D._Haelew._4715a
+|        |  |     |  |  +--| (73)
+|        |  |     |  |  |  +--Laboulbenia_algerina_D._Haelew._5406a
+|        |  |     |  +--| (40)
+|        |  |     |     |     +--Laboulbenia_coneglianensis_D._Haelew._3759a
+|        |  |     |     |  +--| (61)
+|        |  |     |     |  |  +--Laboulbenia_coneglanensis_MG029H_MN394847
+|        |  |     |     +--| (70)
+|        |  |     |        +--Laboulbenia_coneglanensis_MG029G_MN394846
+|        |  |  +--| (88)
+|        |  |  |  +--Laboulbenia_melanaria_D._Haelew._5353a
+|        |  +--| (83)
+|        |     |                    +--Laboulbenia_notiophili_D._Haelew._3334a
+|        |     |                 +--| (45)
+|        |     |                 |  +--Laboulbenia_notiophili_D._Haelew._5506a
+|        |     |              +--| (63)
+|        |     |              |  |  +--Laboulbenia_notiophili_D._Haelew._5505a
+|        |     |              |  +--| (31)
+|        |     |              |     +--Laboulbenia_notiophili_D._Haelew._6763a
+|        |     |           +--| (63)
+|        |     |           |  +--Laboulbenia_notiophili_D._Haelew._4235a
+|        |     |        +--| (15)
+|        |     |        |  |     +--Laboulbenia_notiophili_D._Haelew._5356a
+|        |     |        |  |  +--| (95)
+|        |     |        |  |  |  |  +--Laboulbenia_notiophili_D._Haelew._5363a
+|        |     |        |  |  |  +--| (60)
+|        |     |        |  |  |     |        +--Laboulbenia_notiophili_D._Haelew._5405a
+|        |     |        |  |  |     |     +--| (57)
+|        |     |        |  |  |     |     |  +--Laboulbenia_notiophili_D._Haelew._6003a
+|        |     |        |  |  |     |  +--| (53)
+|        |     |        |  |  |     |  |  |  +--Laboulbenia_notiophili_D._Haelew._5725a
+|        |     |        |  |  |     |  |  +--| (49)
+|        |     |        |  |  |     |  |     |  +--Laboulbenia_notiophili_ADK6360-3
+|        |     |        |  |  |     |  |     +--| (65)
+|        |     |        |  |  |     |  |        +--Laboulbenia_notiophili_ADK6422
+|        |     |        |  |  |     +--| (45)
+|        |     |        |  |  |        +--Laboulbenia_notiophili_D._Haelew._5726a
+|        |     |        |  +--| (34)
+|        |     |        |     +--Laboulbenia_metableti_D._Haelew._4573a
+|        |     |     +--| (49)
+|        |     |     |  |           +--Laboulbenia_stilicicola_D._Haelew._4057a
+|        |     |     |  |        +--| (26)
+|        |     |     |  |        |  +--Laboulbenia_stilicicola_D._Haelew._4057c
+|        |     |     |  |     +--| (25)
+|        |     |     |  |     |  +--Laboulbenia_stilicicola_D._Haelew._5723a
+|        |     |     |  |  +--| (57)
+|        |     |     |  |  |  +--Laboulbenia_stilicicola_D._Haelew._5724a
+|        |     |     |  +--| (65)
+|        |     |     |     +--Laboulbenia_stilicicola_D._Haelew_1467a_MN394856
+|        |     |  +--| (73)
+|        |     |  |  |     +--Laboulbenia_notiophili_D._Haelew._4193a
+|        |     |  |  |  +--| (35)
+|        |     |  |  |  |  +--Laboulbenia_notiophili_D._Haelew._4728a
+|        |     |  |  +--| (50)
+|        |     |  |     +--Laboulbenia_notiophili_D._Haelew._4476a
+|        |     +--| (82)
+|        |        +--Laboulbenia_calathi_D._Haelew._1007a
+|     +--| (70)
+|     |  |           +--Laboulbenia_elaphricola_D._Haelew._4103a
+|     |  |        +--| (100)
+|     |  |        |  |  +--Laboulbenia_vulgaris_D._Haelew._5689a
+|     |  |        |  +--| (100)
+|     |  |        |     +--Laboulbenia_vulgaris_D._Haelew._5690a
+|     |  |     +--| (50)
+|     |  |     |  |  +--Laboulbenia_thaxteri_D._Haelew._3982d
+|     |  |     |  +--| (100)
+|     |  |     |     |  +--Laboulbenia_thaxteri_D._Haelew._6762a
+|     |  |     |     +--| (65)
+|     |  |     |        +--Laboulbenia_thaxteri_D._Haelew._4064a
+|     |  |  +--| (49)
+|     |  |  |  |  +--Laboulbenia_vulgaris_D._Haelew._5347b
+|     |  |  |  +--| (100)
+|     |  |  |     |  +--Laboulbenia_vulgaris_D._Haelew._5702a
+|     |  |  |     +--| (76)
+|     |  |  |        +--Laboulbenia_vulgaris_D._Haelew._4711a
+|     |  +--| (53)
+|     |     |              +--Laboulbenia_kobilae_D._Haelew._6549a
+|     |     |           +--| (100)
+|     |     |           |  +--Laboulbenia_kobilae_D._Haelew._6553a
+|     |     |        +--| (98)
+|     |     |        |  |        +--Laboulbenia_kobilae_D._Haelew._6553d
+|     |     |        |  |     +--| (44)
+|     |     |        |  |     |  +--Laboulbenia_shanorii_D._Haelew._6554a
+|     |     |        |  |  +--| (63)
+|     |     |        |  |  |  +--Laboulbenia_shanorii_D._Haelew._7154a
+|     |     |        |  +--| (55)
+|     |     |        |     |  +--Laboulbenia_shanorii_D._Haelew._6551a
+|     |     |        |     +--| (98)
+|     |     |        |        +--Laboulbenia_shanorii_D._Haelew._6551b
+|     |     |     +--| (70)
+|     |     |     |  |                             +--Laboulbenia_nebriae_D._Haelew._5706a
+|     |     |     |  |                          +--| (21)
+|     |     |     |  |                          |  |              +--Laboulbenia_sp_D._Haelew._5707a
+|     |     |     |  |                          |  |           +--| (34)
+|     |     |     |  |                          |  |           |  +--Laboulbenia_vulgaris_D._Haelew._5727a
+|     |     |     |  |                          |  |        +--| (8)
+|     |     |     |  |                          |  |        |  +--Laboulbenia_vulgaris_D._Haelew._4231b
+|     |     |     |  |                          |  |     +--| (5)
+|     |     |     |  |                          |  |     |  +--Laboulbenia_vulgaris_D._Haelew._4375a
+|     |     |     |  |                          |  |  +--| (4)
+|     |     |     |  |                          |  |  |  +--Laboulbenia_vulgaris_D._Haelew._3776b
+|     |     |     |  |                          |  +--| (31)
+|     |     |     |  |                          |     +--Laboulbenia_vulgaris_D._Haelew._3774a
+|     |     |     |  |                       +--| (12)
+|     |     |     |  |                       |  +--Laboulbenia_vulgaris_D.Haelew._6636a
+|     |     |     |  |                    +--| (18)
+|     |     |     |  |                    |  +--Laboulbenia_vulgaris_D._Haelew._5728a
+|     |     |     |  |                 +--| (18)
+|     |     |     |  |                 |  |     +--Laboulbenia_sp_D._Haelew._5705a
+|     |     |     |  |                 |  |  +--| (100)
+|     |     |     |  |                 |  |  |  +--Laboulbenia_sp_D._Haelew._5705c
+|     |     |     |  |                 |  +--| (51)
+|     |     |     |  |                 |     +--Laboulbenia_vulgaris_D._Haelew._5714a
+|     |     |     |  |              +--| (1)
+|     |     |     |  |              |  +--Laboulbenia_vulgaris_E10T2_MT703822
+|     |     |     |  |           +--| (3)
+|     |     |     |  |           |  +--Laboulbenia_vulgaris_E0T6_MT703821
+|     |     |     |  |        +--| (19)
+|     |     |     |  |        |  |  +--Laboulbenia_vulgaris_ADK5557
+|     |     |     |  |        |  +--| (42)
+|     |     |     |  |        |     +--Laboulbenia_vulgaris_E11T6_MT703823
+|     |     |     |  |     +--| (18)
+|     |     |     |  |     |  |        +--Laboulbenia_vulgaris_D._Haelew_1455a_MN397135
+|     |     |     |  |     |  |     +--| (50)
+|     |     |     |  |     |  |     |  +--Laboulbenia_vulgaris_D._Haelew_1455b_MN397136
+|     |     |     |  |     |  |  +--| (55)
+|     |     |     |  |     |  |  |  +--Laboulbenia_vulgaris_D._Haelew_1459a_MN397137
+|     |     |     |  |     |  +--| (77)
+|     |     |     |  |     |     |  +--Laboulbenia_vulgaris_D._Haelew._5688a
+|     |     |     |  |     |     +--| (33)
+|     |     |     |  |     |        +--Laboulbenia_vulgaris_D._Haelew_1460a_MN397138
+|     |     |     |  |  +--| (70)
+|     |     |     |  |  |  |  +--Laboulbenia_sp_D._Haelew._5710a
+|     |     |     |  |  |  +--| (32)
+|     |     |     |  |  |     |        +--Laboulbenia_vulgaris_D._Haelew._6515a
+|     |     |     |  |  |     |     +--| (53)
+|     |     |     |  |  |     |     |  +--Laboulbenia_vulgaris_D._Haelew._6515b
+|     |     |     |  |  |     |  +--| (92)
+|     |     |     |  |  |     |  |  +--Laboulbenia_vulgaris_D._Haelew._6516a
+|     |     |     |  |  |     +--| (55)
+|     |     |     |  |  |        +--Laboulbenia_vulgaris_D._Haelew._3069a
+|     |     |     |  +--| (72)
+|     |     |     |     |                    +--Laboulbenia_vulgaris_D._Haelew._5650a
+|     |     |     |     |                 +--| (66)
+|     |     |     |     |                 |  +--Laboulbenia_vulgaris_D._Haelew._5664a
+|     |     |     |     |              +--| (66)
+|     |     |     |     |              |  +--Laboulbenia_vulgaris_D._Haelew._5667a
+|     |     |     |     |           +--| (66)
+|     |     |     |     |           |  +--Laboulbenia_vulgaris_D._Haelew._5654a
+|     |     |     |     |        +--| (80)
+|     |     |     |     |        |  +--Laboulbenia_vulgaris_D._Haelew._3777a
+|     |     |     |     |     +--| (97)
+|     |     |     |     |     |  +--Laboulbenia_vulgaris_D._Haelew._5697a
+|     |     |     |     |  +--| (60)
+|     |     |     |     |  |  |     +--Laboulbenia_vulgaris_D._Haelew._6635a
+|     |     |     |     |  |  |  +--| (93)
+|     |     |     |     |  |  |  |  +--Laboulbenia_vulgaris_D._Haelew._3775a
+|     |     |     |     |  |  +--| (95)
+|     |     |     |     |  |     +--Laboulbenia_vulgaris_D._Haelew._7184a
+|     |     |     |     +--| (92)
+|     |     |     |        +--Laboulbenia_vulgaris_D._Haelew._6840a
+|     |     |  +--| (73)
+|     |     |  |  +--Laboulbenia_vulgaris_D._Haelew._5716a
+|     |     +--| (29)
+|     |        |     +--Laboulbenia_murmanica_D._Haelew._4334a
+|     |        |  +--| (99)
+|     |        |  |  |              +--Laboulbenia_murmanica_D._Haelew._5603a
+|     |        |  |  |           +--| (76)
+|     |        |  |  |           |  +--Laboulbenia_murmanica_D._Haelew._5617a
+|     |        |  |  |        +--| (50)
+|     |        |  |  |        |  +--Laboulbenia_murmanica_D._Haelew._5619a
+|     |        |  |  |     +--| (22)
+|     |        |  |  |     |  +--Laboulbenia_murmanica_D._Haelew._5631a
+|     |        |  |  |  +--| (80)
+|     |        |  |  |  |  +--Laboulbenia_murmanica_D._Haelew._5636a
+|     |        |  |  +--| (89)
+|     |        |  |     +--Laboulbenia_murmanica_D._Haelew._5622a
+|     |        +--| (23)
+|     |           |  +--Laboulbenia_sp_D._Haelew._5708a
+|     |           +--| (54)
+|     |              +--Laboulbenia_vulgaris_D._Haelew._5709a
+|  +--| (69)
+|  |  |                    +--Laboulbenia_pedicellata_D._Haelew._4173a
+|  |  |                 +--| (100)
+|  |  |                 |  +--Laboulbenia_pedicellata_D._Haelew._4173b
+|  |  |              +--| (74)
+|  |  |              |  +--Laboulbenia_pedicellata_D._Haelew._3061a
+|  |  |           +--| (40)
+|  |  |           |  |        +--Laboulbenia_pedicellata_D._Haelew._5700a
+|  |  |           |  |     +--| (100)
+|  |  |           |  |     |  +--Laboulbenia_pedicellata_D._Haelew._6565a
+|  |  |           |  |  +--| (85)
+|  |  |           |  |  |  +--Laboulbenia_pedicellata_D._Haelew._5719a
+|  |  |           |  +--| (89)
+|  |  |           |     +--Laboulbenia_pedicellata_D._Haelew._5053b
+|  |  |        +--| (48)
+|  |  |        |  |     +--Laboulbenia_pedicellata_D._Haelew._3230b
+|  |  |        |  |  +--| (40)
+|  |  |        |  |  |  +--Laboulbenia_pedicellata_ADK6252
+|  |  |        |  +--| (60)
+|  |  |        |     |  +--Laboulbenia_pedicellata_D._Haelew._5644a
+|  |  |        |     +--| (75)
+|  |  |        |        +--Laboulbenia_pedicellata_H84-1_KY350537
+|  |  |     +--| (87)
+|  |  |     |  +--Laboulbenia_pedicellata_D._Haelew._5676a
+|  |  |  +--| (82)
+|  |  |  |  +--Laboulbenia_pedicellata_D._Haelew._7177a
+|  |  +--| (87)
+|  |     |           +--Laboulbenia_pedicellata_D._Haelew._5699a
+|  |     |        +--| (99)
+|  |     |        |  |     +--Laboulbenia_pedicellata_D._Haelew._4383a
+|  |     |        |  |  +--| (65)
+|  |     |        |  |  |  +--Laboulbenia_pedicellata_D._Haelew._5348b
+|  |     |        |  +--| (74)
+|  |     |        |     +--Laboulbenia_pedicellata_D._Haelew._4392a
+|  |     |     +--| (92)
+|  |     |     |  |  +--Laboulbenia_pedicellata_D._Haelew._5703a
+|  |     |     |  +--| (100)
+|  |     |     |     +--Laboulbenia_pedicellata_D._Haelew._5704a
+|  |     |  +--| (57)
+|  |     |  |  +--Laboulbenia_pedicellata_D._Haelew._3062a
+|  |     +--| (23)
+|  |        +--Laboulbenia_pedicellata_D._Haelew._5715a
++--| (75)
+|  |        +--Laboulbenia_clivinalis_D._Haelew._3976a
+|  |     +--| (66)
+|  |     |  +--Laboulbenia_clivinalis_D._Haelew._3037a
+|  |  +--| (99)
+|  |  |  +--Laboulbenia_clivinalis_D._Haelew._5568a
+|  +--| (81)
+|     |     +--Laboulbenia_littoralis_ADK5159
+|     |  +--| (96)
+|     |  |  |  +--Laboulbenia_littoralis_D._Haelew._5585a
+|     |  |  +--| (100)
+|     |  |     +--Laboulbenia_littoralis_D._Haelew._5609a
+|     +--| (93)
+|        |  +--Laboulbenia_slackensis_D._Haelew._4155a
+|        +--| (99)
+|           |  +--Laboulbenia_slackensis_D._Haelew._4128a
+|           +--| (99)
+|              +--Laboulbenia_slackensis_D._Haelew._4131a
+|
++--Botryandromyces_ornatus_AW821
+
+
+Consensus tree in newick format: 
+
+(Botryandromyces_heteroceri_D._Haelew._4197b:0.5867625544,((((((((((((Hesperomyces_parexochomi_D._Haelew._1465b:3.7306522529,Nycteromyces_streblidinus_D._Haelew._1324e:3.1211413203)100:2.4384380481,(Eucantharomyces_egae_LG359:1.4270833733,Misgomyces_dyschirii_LG487:0.5381346845)98:1.8729028460)58:0.7464633912,(((Laboulbenia_insigninoda_D._Haelew._4202b:0.0010973288,Laboulbenia_insigninoda_D._Haelew._4203a:0.0000026891)100:0.2332573468,((((Laboulbenia_cf._dorstii_D._Haelew._4194c:0.1230732657,Laboulbenia_sp._D._Haelew._1113d:0.1315065258)59:0.0304935517,(Laboulbenia_systenae_D._Haelew_1342b_MN394857:0.0000025388,Laboulbenia_systenae_D._Haelew_1342c_MN394858:0.0000020007)100:0.0941769260)85:0.1344508295,Laboulbenia_sp._isolate_D._Haelew._971a:0.0610289287)96:0.3467169035,((Laboulbenia_pheropsophi_D._Haelew._1009b:0.0000021586,Laboulbenia_pheropsophi_D._Haelew._1009a:0.0000020007)100:0.1812448731,((Laboulbenia_spissa_nom._prov._D._Haelew._4199c:0.0000021573,Laboulbenia_spissa_nom._prov._D._Haelew._4199d:0.0000021573)89:0.0000021573,Laboulbenia_spissa_nom._prov._D._Haelew._4199e:0.0000021573)100:0.3024423055)21:0.0128293425)25:0.0303420417)18:0.0139565387,((Laboulbenia_galeritae_D._Haelew._4181a:0.0000021573,Laboulbenia_galeritae_D._Haelew._4182b:0.0000029239)100:0.0463277599,Laboulbenia_perplexa_D._Haelew._4195c:0.0754650968)95:0.1321368032)26:0.0000023661)23:0.0812760881,Laboulbenia_cf._disonichae_D._Haelew._4194b:0.5931369155)5:0.0000027826,(((((Laboulbenia_bradycelli_D._Haelew._5564a:0.0000023953,Laboulbenia_bradycelli_D._Haelew._5903a:0.0006867299)97:0.0348200777,Laboulbenia_benjaminii_D._Haelew._3758a:0.0084248157)94:0.0429421061,(Laboulbenia_stenolophi_D._Haelew._6766a:0.0014423011,Laboulbenia_anoplogenii_D._Haelew._4479b:0.0000022503)100:0.3328376272)58:0.0223036152,Laboulbenia_pterostichi_D._Haelew._4678b:0.1338105043)92:0.0840804548,(Laboulbenia_eubradycelli_D._Haelew._4093a:0.0024222901,Laboulbenia_eubradycelli_D._Haelew._4196b:0.0000027452)98:0.1251636168)30:0.0283416695)2:0.0125232460,(((Laboulbenia_bruchii_D._Haelew._1346b:0.1179194904,Laboulbenia_sp._D._Haelew._967a:0.3980147302)92:0.3917838471,Laboulbenia_temperei_D._Haelew._3962c:0.6729407209)24:0.0352250392,(Laboulbenia_hyalopoda_D._Haelew._3755a:0.1907011602,Laboulbenia_casnoniae_D._Haelew._1746a:0.1402247834)24:0.0075646628)9:0.0343736543)7:0.0229364851,((((((Laboulbenia_collae_D._Haelew_1456b_MN394845:0.0014230323,Laboulbenia_collae_D._Haelew_1461b_MN397131:0.0000023953)48:0.0000027434,Laboulbenia_collae_D._Haelew_1456a_MN394844:0.0000020007)27:0.0000023198,(((Laboulbenia_collae_D._Haelew_1461a_MN397130:0.0007246968,Laboulbenia_collae_D._Haelew._4101b:0.0000023525)27:0.0000021628,Laboulbenia_collae_D._Haelew._3038b:0.0000023525)29:0.0000025321,(Laboulbenia_collae_D._Haelew._4308b:0.0010723142,Laboulbenia_collae_D._Haelew._3038a:0.0000021573)36:0.0003833034)10:0.0000023953)49:0.0000028865,Laboulbenia_collae_D._Haelew._6765a:0.0014405304)99:0.2386641507,((Laboulbenia_quarantenae_D._Haelew._5696a:0.0000025343,Laboulbenia_quarantenae_E13T12_MT371368:0.0000020034)98:0.0307804852,Laboulbenia_vulgaris_D._Haelew._5675a:0.0372406353)92:0.0536666317)14:0.0115548054,((((((((((Laboulbenia_flagellata_D._Haelew_1454a:0.0000023953,(Laboulbenia_flagellata_D._Haelew_1454b:0.0000026735,(Laboulbenia_flagellata_D._Haelew._3966a:0.0000023525,(Laboulbenia_flagellata_D._Haelew._4101a:0.0018606250,Laboulbenia_flagellata_D._Haelew_1458a:0.0000020007)40:0.0000028025)62:0.0000023525)62:0.0008744062)39:0.0000027607,Laboulbenia_flagellata_D._Haelew._5649a:0.0000023953)39:0.0000027607,Laboulbenia_flagellata_D._Haelew._6517a:0.0000023953)40:0.0000028435,Laboulbenia_flagellata_D._Haelew._4099a:0.0020845702)60:0.0010973111,Laboulbenia_sylvatica_D._Haelew._6847a:0.0008089192)95:0.0356232948,((((((((((Laboulbenia_flagellata_D._Haelew_1457b:0.0016393530,((Laboulbenia_flagellata_D._Haelew._3321c:0.0000021573,Laboulbenia_flagellata_D._Haelew._3321d:0.0000021573)34:0.0000021573,(Laboulbenia_flagellata_D._Haelew._5729a:0.0018911570,Laboulbenia_flagellata_D._Haelew_1457a:0.0000020007)18:0.0000021998)24:0.0000021006)42:0.0037201351,Laboulbenia_flagellata_H85-1_KY350538:0.0000020007)34:0.0002533652,Laboulbenia_flagellata_D._Haelew_1457c:0.0000020007)11:0.0000011215,Laboulbenia_flagellata_D._Haelew._6770b:0.0000021573)8:0.0010104996,((((Laboulbenia_flagellata_D._Haelew._5712a:0.0000024424,Laboulbenia_flagellata_D._Haelew._5576a:0.0243563198)58:0.0021353241,Laboulbenia_flagellata_D._Haelew._7308a:0.0000021573)80:0.0096812337,Laboulbenia_flagellata_D._Haelew._7308b:0.0000021573)97:0.0171825769,(Laboulbenia_flagellata_D._Haelew._4538a:0.0000028025,Laboulbenia_flagellata_E11T11_MT703824:0.0000020007)65:0.0037521326)36:0.0013626565)6:0.0000026438,((Laboulbenia_flagellata_D._Haelew._4733a:0.0000023525,Laboulbenia_flagellata_D._Haelew._5354a:0.0000023525)7:0.0000023525,Laboulbenia_flagellata_D._Haelew._5755a:0.0000023525)4:0.0000023525)16:0.0000028198,Laboulbenia_flagellata_D._Haelew._5711a:0.0184484267)24:0.0045744149,Laboulbenia_flagellata_D._Haelew._5991a:0.0019136332)7:0.0000025671,(Laboulbenia_flagellata_D._Haelew._4480a:0.0090738970,((Laboulbenia_flagellata_D._Haelew._6617b:0.0000025180,Laboulbenia_flagellata_isolate_E13T1_MT703825:0.0086595143)88:0.0016826066,Laboulbenia_flagellata_D._Haelew._6617a:0.0000020007)48:0.0130991826)54:0.0117174704)14:0.0010403559,(Laboulbenia_elaphri_D._Haelew._5732a:0.0164480407,((Laboulbenia_expectata_D._Haelew._4363a:0.0000023525,Laboulbenia_flagellata_D._Haelew._4483a:0.0000023525)86:0.0000023525,Laboulbenia_expectata_D._Haelew._5577a:0.0000023525)100:0.0259216355)23:0.0020212472)83:0.0271842275)64:0.0192625873,((Laboulbenia_flagellata_D._Haelew._3769a:0.0000027354,Laboulbenia_flagellata_isolate_E13T11_MT703826:0.0000020007)35:0.0000027354,Laboulbenia_flagellata_D.Haelew._6788a:0.0000029763)87:0.0251788740)82:0.0544219432,((((Laboulbenia_pseudomasei_D._Haelew._4581a:0.0476572021,(Laboulbenia_pseudomasei_ADK6258:0.0063702990,Laboulbenia_pseudomasei_ADK6418:0.0000020007)53:0.0000020034)45:0.0116995410,Laboulbenia_pseudomasei_ADK6368:0.0000020007)43:0.0037350413,Laboulbenia_pseudomasei_E13T4:0.0226558406)44:0.0142701380,Laboulbenia_rougetii_D._Haelew._4772b:0.0810742839)35:0.0116623951)46:0.0168628585,(((Laboulbenia_elongata_D._Haelew._4179a:0.0284919926,(Laboulbenia_elongata_D._Haelew._4183a:0.0000023525,(Laboulbenia_elongata_D._Haelew._4184a:0.0000023525,Laboulbenia_elongata_D._Haelew._4187b:0.0000023525)97:0.0000023525)100:0.0442962377)98:0.0401340355,Laboulbenia_magnifica_sp._nov._D._Haelew._4645b:0.0181297301)94:0.0292983671,(Laboulbenia_sp._D._Haelew._6504a:0.0000027415,Laboulbenia_sp._D._Haelew._6480a:0.0000020007)99:0.0395398181)54:0.0118484731)70:0.0440952808,(Laboulbenia_giardii_D._Haelew._3052a:0.0000021573,(Laboulbenia_giardii_D._Haelew._4154a:0.0000021573,Laboulbenia_giardii_D._Haelew._4170a:0.0000020972)88:0.0000020972)100:0.1695970908)28:0.0164250339)4:0.0152195592)2:0.0219379720,((((Laboulbenia_cristata_D._Haelew._3770a:0.0034466454,((Laboulbenia_cristata_D._Haelew._3970a:0.0000023953,(Laboulbenia_cristata_D._Haelew._3970b:0.0000023953,Laboulbenia_cristata_D._Haelew._3970d:0.0000023953)69:0.0000023953)99:0.0071744964,((Laboulbenia_cristata_D._Haelew._5713c:0.0000026063,Laboulbenia_cristata_D._Haelew._6790a:0.0000023961)94:0.0028013125,((Laboulbenia_cristata_D._Haelew._6624a:0.0000023953,Laboulbenia_cristata_D._Haelew._6625a:0.0000023953)99:0.0000022212,Laboulbenia_cristata_D._Haelew._6623a:0.0000021573)74:0.0028213161)26:0.0000022421)57:0.0016714247)93:0.1121694087,Laboulbenia_diopsidis_D._Haelew_1254a_MN394848:0.2109496169)99:0.4008084135,((((((Laboulbenia_fasciculata_D._Haelew._3044a:0.0000020491,Laboulbenia_fasciculata_D._Haelew._5902a:0.0000023953)100:0.0000024069,Laboulbenia_fasciculata_ex_Patrobus_atrorufus_ADK6261:0.0000025086)100:0.0421014136,(Laboulbenia_fasciculata_D._Haelew._3045a:0.0000025698,Laboulbenia_fasciculata_f_omophroni_D._Haelew._5756a:0.0000020007)100:0.0301735417)98:0.3002415898,((Laboulbenia_bicornis_D._Haelew._1229b:0.0000021573,Laboulbenia_bicornis_D._Haelew._4333a:0.0000021573)100:0.2809861851,(Laboulbenia_gyrinicola_D._Haelew._4489a:0.0000021573,Laboulbenia_gyrinicola_D._Haelew._4489b:0.0077609298)100:0.1201873587)99:0.2782490192)56:0.0789425656,((Laboulbenia_inflata_D._Haelew._6786a:0.0000027458,Laboulbenia_sp._D._Haelew._6574a:0.0000023953)100:0.0175276490,(((Laboulbenia_philonthi_D._Haelew._6518a:0.0000026063,Laboulbenia_philonthi_D._Haelew._6622a:0.0000026568)100:0.0070454830,Laboulbenia_philonthi_MG155:0.0000023717)85:0.0128059754,Laboulbenia_philonthi_D._Haelew._6604a:0.0498595925)87:0.0669840286)91:0.1191781301)54:0.1379310098,(((Laboulbenia_argutoris_D._Haelew._3035a:0.0017756894,Laboulbenia_aubryi_D._Haelew._3756a:0.0000023525)62:0.0014334393,Laboulbenia_argutoris_D._Haelew._4095a:0.0000023525)72:0.0003374031,Laboulbenia_argutoris_D._Haelew._4465b:0.0000023525)99:0.1782600440)15:0.0200301007)9:0.0233011528,(Laboulbenia_sp_D._Haelew._7179a:0.5330588539,((Laboulbenia_ophoni_D._Haelew._4083a:0.0000029763,Laboulbenia_ophoni_D._Haelew._4714a:0.0000021573)100:0.0287255620,Laboulbenia_sp._D._Haelew._4256a:0.0182375083)93:0.0726185167)22:0.0242270660)8:0.0168568057)1:0.0000026048,((((Laboulbenia_anisodactyli_D._Haelew._6787a:0.0064644528,(Laboulbenia_coneglianensis_D._Haelew._6609a:0.0000023525,Laboulbenia_coneglianensis_D._Haelew._6789a:0.0000023525)56:0.0000023525)97:0.0286896740,((Laboulbenia_cf._coneglianensis_D._Haelew._4715a:0.0459942430,Laboulbenia_algerina_D._Haelew._5406a:0.0504261345)73:0.0169508715,((Laboulbenia_coneglianensis_D._Haelew._3759a:0.0203367235,Laboulbenia_coneglanensis_MG029H_MN394847:0.0000020007)61:0.0000025596,Laboulbenia_coneglanensis_MG029G_MN394846:0.0000020007)70:0.0000022293)40:0.0064705437)57:0.0163241369,Laboulbenia_melanaria_D._Haelew._5353a:0.0611209240)88:0.1037622428,(((((((Laboulbenia_notiophili_D._Haelew._3334a:0.0000026320,Laboulbenia_notiophili_D._Haelew._5506a:0.0000026063)45:0.0017007380,(Laboulbenia_notiophili_D._Haelew._5505a:0.0000023953,Laboulbenia_notiophili_D._Haelew._6763a:0.0023158017)31:0.0004656676)63:0.0008906063,Laboulbenia_notiophili_D._Haelew._4235a:0.0014477024)63:0.0026161272,((Laboulbenia_notiophili_D._Haelew._5356a:0.0000026063,(Laboulbenia_notiophili_D._Haelew._5363a:0.0000026063,(((Laboulbenia_notiophili_D._Haelew._5405a:0.0000023953,Laboulbenia_notiophili_D._Haelew._6003a:0.0000023953)57:0.0000023953,(Laboulbenia_notiophili_D._Haelew._5725a:0.0009929985,(Laboulbenia_notiophili_ADK6360-3:0.0000020007,Laboulbenia_notiophili_ADK6422:0.0000020007)65:0.0000029995)49:0.0000023943)53:0.0000023092,Laboulbenia_notiophili_D._Haelew._5726a:0.0000026063)45:0.0000023092)60:0.0000023092)95:0.0059366194,Laboulbenia_metableti_D._Haelew._4573a:0.0051251868)34:0.0011205273)15:0.0000022257,((((Laboulbenia_stilicicola_D._Haelew._4057a:0.0026661818,Laboulbenia_stilicicola_D._Haelew._4057c:0.0000023525)26:0.0000022209,Laboulbenia_stilicicola_D._Haelew._5723a:0.0000023953)25:0.0000023953,Laboulbenia_stilicicola_D._Haelew._5724a:0.0000023953)57:0.0000026648,Laboulbenia_stilicicola_D._Haelew_1467a_MN394856:0.0000020007)65:0.0062209619)49:0.0017662559,((Laboulbenia_notiophili_D._Haelew._4193a:0.0000021628,Laboulbenia_notiophili_D._Haelew._4728a:0.0000023525)35:0.0000021628,Laboulbenia_notiophili_D._Haelew._4476a:0.0000023525)50:0.0000021628)73:0.0387305984,Laboulbenia_calathi_D._Haelew._1007a:0.0389005522)82:0.0779066928)83:0.1079251439)12:0.0082973976,((((Laboulbenia_elaphricola_D._Haelew._4103a:0.0181948549,(Laboulbenia_vulgaris_D._Haelew._5689a:0.0000023953,Laboulbenia_vulgaris_D._Haelew._5690a:0.0000023953)100:0.0221646667)100:0.0805070060,(Laboulbenia_thaxteri_D._Haelew._3982d:0.0000023953,(Laboulbenia_thaxteri_D._Haelew._6762a:0.0015353653,Laboulbenia_thaxteri_D._Haelew._4064a:0.0074580652)65:0.0024065895)100:0.1382580850)50:0.0281183315,(Laboulbenia_vulgaris_D._Haelew._5347b:0.0017692260,(Laboulbenia_vulgaris_D._Haelew._5702a:0.0021666982,Laboulbenia_vulgaris_D._Haelew._4711a:0.0000021573)76:0.0042186365)100:0.1246662389)49:0.0332673765,(((((Laboulbenia_kobilae_D._Haelew._6549a:0.0018967075,Laboulbenia_kobilae_D._Haelew._6553a:0.0008757098)100:0.0049448784,(((Laboulbenia_kobilae_D._Haelew._6553d:0.0000027452,Laboulbenia_shanorii_D._Haelew._6554a:0.0000023953)44:0.0000027452,Laboulbenia_shanorii_D._Haelew._7154a:0.0025436225)63:0.0011715598,(Laboulbenia_shanorii_D._Haelew._6551a:0.0347452367,Laboulbenia_shanorii_D._Haelew._6551b:0.0159717896)98:0.0057518013)55:0.0005302459)98:0.0416464379,(((((((((((Laboulbenia_nebriae_D._Haelew._5706a:0.0036154203,(((((Laboulbenia_sp_D._Haelew._5707a:0.0028138085,Laboulbenia_vulgaris_D._Haelew._5727a:0.0006923695)34:0.0004444159,Laboulbenia_vulgaris_D._Haelew._4231b:0.0033887659)8:0.0000021163,Laboulbenia_vulgaris_D._Haelew._4375a:0.0000023525)5:0.0000021163,Laboulbenia_vulgaris_D._Haelew._3776b:0.0000023525)4:0.0000021163,Laboulbenia_vulgaris_D._Haelew._3774a:0.0000023525)31:0.0001591545)21:0.0024050404,Laboulbenia_vulgaris_D.Haelew._6636a:0.0000021573)12:0.0024122677,Laboulbenia_vulgaris_D._Haelew._5728a:0.0000021573)18:0.0018826096,((Laboulbenia_sp_D._Haelew._5705a:0.0000026063,Laboulbenia_sp_D._Haelew._5705c:0.0000022208)100:0.0000027352,Laboulbenia_vulgaris_D._Haelew._5714a:0.0000021573)51:0.0189857742)18:0.0000028611)5:0.0000026730,Laboulbenia_vulgaris_E10T2_MT703822:0.0066225402)1:0.0000024454,Laboulbenia_vulgaris_E0T6_MT703821:0.0000020007)3:0.0000022505,(Laboulbenia_vulgaris_ADK5557:0.0000020007,Laboulbenia_vulgaris_E11T6_MT703823:0.0066205228)42:0.0065756574)19:0.0106353048,(((Laboulbenia_vulgaris_D._Haelew_1455a_MN397135:0.0000026063,Laboulbenia_vulgaris_D._Haelew_1455b_MN397136:0.0000022208)50:0.0000022208,Laboulbenia_vulgaris_D._Haelew_1459a_MN397137:0.0000023953)55:0.0000023953,(Laboulbenia_vulgaris_D._Haelew._5688a:0.0022755437,Laboulbenia_vulgaris_D._Haelew_1460a_MN397138:0.0000023525)33:0.0000022209)77:0.0386642298)18:0.0014468843,(Laboulbenia_sp_D._Haelew._5710a:0.0565626835,(((Laboulbenia_vulgaris_D._Haelew._6515a:0.0021042758,Laboulbenia_vulgaris_D._Haelew._6515b:0.0000023953)53:0.0000022902,Laboulbenia_vulgaris_D._Haelew._6516a:0.0000023525)92:0.0458627771,Laboulbenia_vulgaris_D._Haelew._3069a:0.0306013631)55:0.0000028826)32:0.0095281236)70:0.0223202820,(((((((Laboulbenia_vulgaris_D._Haelew._5650a:0.0000023953,Laboulbenia_vulgaris_D._Haelew._5664a:0.0000023953)66:0.0000023953,Laboulbenia_vulgaris_D._Haelew._5667a:0.0000023953)66:0.0000023953,Laboulbenia_vulgaris_D._Haelew._5654a:0.0000023953)66:0.0000025369,Laboulbenia_vulgaris_D._Haelew._3777a:0.0000023525)80:0.0000029743,Laboulbenia_vulgaris_D._Haelew._5697a:0.0000021573)97:0.0215191009,((Laboulbenia_vulgaris_D._Haelew._6635a:0.0019584274,Laboulbenia_vulgaris_D._Haelew._3775a:0.0061645065)93:0.0059658385,Laboulbenia_vulgaris_D._Haelew._7184a:0.0109159972)95:0.0187770133)60:0.0021524936,Laboulbenia_vulgaris_D._Haelew._6840a:0.0205136684)92:0.0182373314)72:0.0195800191)70:0.0110034365,Laboulbenia_vulgaris_D._Haelew._5716a:0.1203862806)73:0.0264421347,((Laboulbenia_murmanica_D._Haelew._4334a:0.0059901569,(((((Laboulbenia_murmanica_D._Haelew._5603a:0.0000023953,Laboulbenia_murmanica_D._Haelew._5617a:0.0000023953)76:0.0000023953,Laboulbenia_murmanica_D._Haelew._5619a:0.0000023953)50:0.0000023953,Laboulbenia_murmanica_D._Haelew._5631a:0.0000023953)22:0.0000023953,Laboulbenia_murmanica_D._Haelew._5636a:0.0000023953)80:0.0000023953,Laboulbenia_murmanica_D._Haelew._5622a:0.0000023953)89:0.0070123419)99:0.0925259109,(Laboulbenia_sp_D._Haelew._5708a:0.1607900548,Laboulbenia_vulgaris_D._Haelew._5709a:0.1338992305)54:0.0159633720)23:0.0066872774)29:0.0172621954)53:0.0251684481)70:0.0706577662,(((((((Laboulbenia_pedicellata_D._Haelew._4173a:0.0000027822,Laboulbenia_pedicellata_D._Haelew._4173b:0.0000023953)100:0.0274892893,Laboulbenia_pedicellata_D._Haelew._3061a:0.0076273760)74:0.0261910234,(((Laboulbenia_pedicellata_D._Haelew._5700a:0.0000023953,Laboulbenia_pedicellata_D._Haelew._6565a:0.0000022242)100:0.0000025630,Laboulbenia_pedicellata_D._Haelew._5719a:0.0000021573)85:0.0000020761,Laboulbenia_pedicellata_D._Haelew._5053b:0.0000020007)89:0.0336885107)40:0.0000023055,((Laboulbenia_pedicellata_D._Haelew._3230b:0.0153710690,Laboulbenia_pedicellata_ADK6252:0.0000020007)40:0.0000027354,(Laboulbenia_pedicellata_D._Haelew._5644a:0.0000027354,Laboulbenia_pedicellata_H84-1_KY350537:0.0000020007)75:0.0130451612)60:0.0130663750)48:0.0231953423,Laboulbenia_pedicellata_D._Haelew._5676a:0.0471654215)87:0.0377379779,Laboulbenia_pedicellata_D._Haelew._7177a:0.0972670730)82:0.0250603190,((((Laboulbenia_pedicellata_D._Haelew._5699a:0.0000028439,((Laboulbenia_pedicellata_D._Haelew._4383a:0.0000023525,Laboulbenia_pedicellata_D._Haelew._5348b:0.0015226048)65:0.0000581706,Laboulbenia_pedicellata_D._Haelew._4392a:0.0000023525)74:0.0001048064)99:0.0680669990,(Laboulbenia_pedicellata_D._Haelew._5703a:0.0000023953,Laboulbenia_pedicellata_D._Haelew._5704a:0.0000023953)100:0.0930441819)92:0.0255650648,Laboulbenia_pedicellata_D._Haelew._3062a:0.2085937684)57:0.0215695878,Laboulbenia_pedicellata_D._Haelew._5715a:0.0718725377)23:0.0158950582)87:0.1433693870)69:0.0579013847,(((Laboulbenia_clivinalis_D._Haelew._3976a:0.0083344418,Laboulbenia_clivinalis_D._Haelew._3037a:0.0000023525)66:0.0024776938,Laboulbenia_clivinalis_D._Haelew._5568a:0.0031176795)99:0.0961654766,((Laboulbenia_littoralis_ADK5159:0.0000026063,(Laboulbenia_littoralis_D._Haelew._5585a:0.0000023953,Laboulbenia_littoralis_D._Haelew._5609a:0.0000023953)100:0.0023939650)96:0.0085292797,(Laboulbenia_slackensis_D._Haelew._4155a:0.0000025714,(Laboulbenia_slackensis_D._Haelew._4128a:0.0016280201,Laboulbenia_slackensis_D._Haelew._4131a:0.0000023525)99:0.0000028069)99:0.0092668747)93:0.0976128457)81:0.0409512862)75:0.1770880847,Botryandromyces_ornatus_AW821:0.1477746588);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t Laboulbenia_partfile.nexus.best_model.nexus.treefile -p Laboulbenia_partfile.nexus.best_model.nexus.best_model.nex
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s Laboulbenia_complete_data.nexus --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s Laboulbenia_complete_data.nexus --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Fri Aug 28 14:28:01 2026
+Total CPU time used: 71844.02354 seconds (19h:57m:24s)
+Total wall-clock time used: 77967.75894 seconds (21h:39m:27s)
+

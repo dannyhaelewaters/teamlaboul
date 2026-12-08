@@ -1,0 +1,12 @@
+#nexus
+begin sets;
+  charset ITS1 = Laboulbenia_complete_data.nexus: 1-634;
+  charset 58S_SSU = Laboulbenia_complete_data.nexus: 635-793  2251-2804;
+  charset ITS2 = Laboulbenia_complete_data.nexus: 794-1273;
+  charset LSU = Laboulbenia_complete_data.nexus: 1274-2250;
+  charpartition mymodels =
+    GTR{0.745455,1.98727,1.29514,0.704883,3.69594}+F{0.23473,0.314346,0.299491,0.151433}+I{0.0213191}+G4{2.23592}: ITS1{40.8859},
+    HKY{7.27821}+F{0.247419,0.241009,0.290674,0.220897}+I{0.484972}+G4{0.725947}: 58S_SSU{1.05348},
+    GTR{2.64896,4.95678,6.79458,0.761473,8.57882}+F{0.143522,0.360811,0.344161,0.151506}+I{0.048643}+G4{0.85646}: ITS2{30.054},
+    GTR{0.847758,2.02228,1.41922,0.301937,9.18189}+F{0.221645,0.272995,0.334462,0.170899}+I{0.383185}+G4{0.478691}: LSU{6.10308};
+end;

@@ -1,0 +1,361 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=259;
+	taxlabels
+	'Botryandromyces_heteroceri_D._Haelew._4197b'
+	'Botryandromyces_ornatus_AW821'
+	'Eucantharomyces_egae_LG359'
+	'Hesperomyces_parexochomi_D._Haelew._1465b'
+	'Laboulbenia_algerina_D._Haelew._5406a'
+	'Laboulbenia_anisodactyli_D._Haelew._6787a'
+	'Laboulbenia_anoplogenii_D._Haelew._4479b'
+	'Laboulbenia_argutoris_D._Haelew._3035a'
+	'Laboulbenia_argutoris_D._Haelew._4095a'
+	'Laboulbenia_argutoris_D._Haelew._4465b'
+	'Laboulbenia_aubryi_D._Haelew._3756a'
+	'Laboulbenia_benjaminii_D._Haelew._3758a'
+	'Laboulbenia_bicornis_D._Haelew._1229b'
+	'Laboulbenia_bicornis_D._Haelew._4333a'
+	'Laboulbenia_bradycelli_D._Haelew._5564a'
+	'Laboulbenia_bradycelli_D._Haelew._5903a'
+	'Laboulbenia_bruchii_D._Haelew._1346b'
+	'Laboulbenia_calathi_D._Haelew._1007a'
+	'Laboulbenia_casnoniae_D._Haelew._1746a'
+	'Laboulbenia_cf._coneglianensis_D._Haelew._4715a'
+	'Laboulbenia_cf._disonichae_D._Haelew._4194b'
+	'Laboulbenia_cf._dorstii_D._Haelew._4194c'
+	'Laboulbenia_clivinalis_D._Haelew._3037a'
+	'Laboulbenia_clivinalis_D._Haelew._3976a'
+	'Laboulbenia_clivinalis_D._Haelew._5568a'
+	'Laboulbenia_collae_D._Haelew._3038a'
+	'Laboulbenia_collae_D._Haelew._3038b'
+	'Laboulbenia_collae_D._Haelew._4101b'
+	'Laboulbenia_collae_D._Haelew._4308b'
+	'Laboulbenia_collae_D._Haelew._6765a'
+	'Laboulbenia_collae_D._Haelew_1456a_MN394844'
+	'Laboulbenia_collae_D._Haelew_1456b_MN394845'
+	'Laboulbenia_collae_D._Haelew_1461a_MN397130'
+	'Laboulbenia_collae_D._Haelew_1461b_MN397131'
+	'Laboulbenia_coneglanensis_MG029G_MN394846'
+	'Laboulbenia_coneglanensis_MG029H_MN394847'
+	'Laboulbenia_coneglianensis_D._Haelew._3759a'
+	'Laboulbenia_coneglianensis_D._Haelew._6609a'
+	'Laboulbenia_coneglianensis_D._Haelew._6789a'
+	'Laboulbenia_cristata_D._Haelew._3770a'
+	'Laboulbenia_cristata_D._Haelew._3970a'
+	'Laboulbenia_cristata_D._Haelew._3970b'
+	'Laboulbenia_cristata_D._Haelew._3970d'
+	'Laboulbenia_cristata_D._Haelew._5713c'
+	'Laboulbenia_cristata_D._Haelew._6623a'
+	'Laboulbenia_cristata_D._Haelew._6624a'
+	'Laboulbenia_cristata_D._Haelew._6625a'
+	'Laboulbenia_cristata_D._Haelew._6790a'
+	'Laboulbenia_diopsidis_D._Haelew_1254a_MN394848'
+	'Laboulbenia_elaphri_D._Haelew._5732a'
+	'Laboulbenia_elaphricola_D._Haelew._4103a'
+	'Laboulbenia_elongata_D._Haelew._4179a'
+	'Laboulbenia_elongata_D._Haelew._4183a'
+	'Laboulbenia_elongata_D._Haelew._4184a'
+	'Laboulbenia_elongata_D._Haelew._4187b'
+	'Laboulbenia_eubradycelli_D._Haelew._4093a'
+	'Laboulbenia_eubradycelli_D._Haelew._4196b'
+	'Laboulbenia_expectata_D._Haelew._4363a'
+	'Laboulbenia_expectata_D._Haelew._5577a'
+	'Laboulbenia_fasciculata_D._Haelew._3044a'
+	'Laboulbenia_fasciculata_D._Haelew._3045a'
+	'Laboulbenia_fasciculata_D._Haelew._5902a'
+	'Laboulbenia_fasciculata_ex_Patrobus_atrorufus_ADK6261'
+	'Laboulbenia_fasciculata_f_omophroni_D._Haelew._5756a'
+	'Laboulbenia_flagellata_D.Haelew._6788a'
+	'Laboulbenia_flagellata_D._Haelew._3321c'
+	'Laboulbenia_flagellata_D._Haelew._3321d'
+	'Laboulbenia_flagellata_D._Haelew._3769a'
+	'Laboulbenia_flagellata_D._Haelew._3966a'
+	'Laboulbenia_flagellata_D._Haelew._4099a'
+	'Laboulbenia_flagellata_D._Haelew._4101a'
+	'Laboulbenia_flagellata_D._Haelew._4480a'
+	'Laboulbenia_flagellata_D._Haelew._4483a'
+	'Laboulbenia_flagellata_D._Haelew._4538a'
+	'Laboulbenia_flagellata_D._Haelew._4733a'
+	'Laboulbenia_flagellata_D._Haelew._5354a'
+	'Laboulbenia_flagellata_D._Haelew._5576a'
+	'Laboulbenia_flagellata_D._Haelew._5649a'
+	'Laboulbenia_flagellata_D._Haelew._5711a'
+	'Laboulbenia_flagellata_D._Haelew._5712a'
+	'Laboulbenia_flagellata_D._Haelew._5729a'
+	'Laboulbenia_flagellata_D._Haelew._5755a'
+	'Laboulbenia_flagellata_D._Haelew._5991a'
+	'Laboulbenia_flagellata_D._Haelew._6517a'
+	'Laboulbenia_flagellata_D._Haelew._6617a'
+	'Laboulbenia_flagellata_D._Haelew._6617b'
+	'Laboulbenia_flagellata_D._Haelew._6770b'
+	'Laboulbenia_flagellata_D._Haelew._7308a'
+	'Laboulbenia_flagellata_D._Haelew._7308b'
+	'Laboulbenia_flagellata_D._Haelew_1454a'
+	'Laboulbenia_flagellata_D._Haelew_1454b'
+	'Laboulbenia_flagellata_D._Haelew_1457a'
+	'Laboulbenia_flagellata_D._Haelew_1457b'
+	'Laboulbenia_flagellata_D._Haelew_1457c'
+	'Laboulbenia_flagellata_D._Haelew_1458a'
+	'Laboulbenia_flagellata_E11T11_MT703824'
+	'Laboulbenia_flagellata_H85-1_KY350538'
+	'Laboulbenia_flagellata_isolate_E13T11_MT703826'
+	'Laboulbenia_flagellata_isolate_E13T1_MT703825'
+	'Laboulbenia_galeritae_D._Haelew._4181a'
+	'Laboulbenia_galeritae_D._Haelew._4182b'
+	'Laboulbenia_giardii_D._Haelew._3052a'
+	'Laboulbenia_giardii_D._Haelew._4154a'
+	'Laboulbenia_giardii_D._Haelew._4170a'
+	'Laboulbenia_gyrinicola_D._Haelew._4489a'
+	'Laboulbenia_gyrinicola_D._Haelew._4489b'
+	'Laboulbenia_hyalopoda_D._Haelew._3755a'
+	'Laboulbenia_inflata_D._Haelew._6786a'
+	'Laboulbenia_insigninoda_D._Haelew._4202b'
+	'Laboulbenia_insigninoda_D._Haelew._4203a'
+	'Laboulbenia_kobilae_D._Haelew._6549a'
+	'Laboulbenia_kobilae_D._Haelew._6553a'
+	'Laboulbenia_kobilae_D._Haelew._6553d'
+	'Laboulbenia_littoralis_ADK5159'
+	'Laboulbenia_littoralis_D._Haelew._5585a'
+	'Laboulbenia_littoralis_D._Haelew._5609a'
+	'Laboulbenia_magnifica_sp._nov._D._Haelew._4645b'
+	'Laboulbenia_melanaria_D._Haelew._5353a'
+	'Laboulbenia_metableti_D._Haelew._4573a'
+	'Laboulbenia_murmanica_D._Haelew._4334a'
+	'Laboulbenia_murmanica_D._Haelew._5603a'
+	'Laboulbenia_murmanica_D._Haelew._5617a'
+	'Laboulbenia_murmanica_D._Haelew._5619a'
+	'Laboulbenia_murmanica_D._Haelew._5622a'
+	'Laboulbenia_murmanica_D._Haelew._5631a'
+	'Laboulbenia_murmanica_D._Haelew._5636a'
+	'Laboulbenia_nebriae_D._Haelew._5706a'
+	'Laboulbenia_notiophili_ADK6360-3'
+	'Laboulbenia_notiophili_ADK6422'
+	'Laboulbenia_notiophili_D._Haelew._3334a'
+	'Laboulbenia_notiophili_D._Haelew._4193a'
+	'Laboulbenia_notiophili_D._Haelew._4235a'
+	'Laboulbenia_notiophili_D._Haelew._4476a'
+	'Laboulbenia_notiophili_D._Haelew._4728a'
+	'Laboulbenia_notiophili_D._Haelew._5356a'
+	'Laboulbenia_notiophili_D._Haelew._5363a'
+	'Laboulbenia_notiophili_D._Haelew._5405a'
+	'Laboulbenia_notiophili_D._Haelew._5505a'
+	'Laboulbenia_notiophili_D._Haelew._5506a'
+	'Laboulbenia_notiophili_D._Haelew._5725a'
+	'Laboulbenia_notiophili_D._Haelew._5726a'
+	'Laboulbenia_notiophili_D._Haelew._6003a'
+	'Laboulbenia_notiophili_D._Haelew._6763a'
+	'Laboulbenia_ophoni_D._Haelew._4083a'
+	'Laboulbenia_ophoni_D._Haelew._4714a'
+	'Laboulbenia_pedicellata_ADK6252'
+	'Laboulbenia_pedicellata_D._Haelew._3061a'
+	'Laboulbenia_pedicellata_D._Haelew._3062a'
+	'Laboulbenia_pedicellata_D._Haelew._3230b'
+	'Laboulbenia_pedicellata_D._Haelew._4173a'
+	'Laboulbenia_pedicellata_D._Haelew._4173b'
+	'Laboulbenia_pedicellata_D._Haelew._4383a'
+	'Laboulbenia_pedicellata_D._Haelew._4392a'
+	'Laboulbenia_pedicellata_D._Haelew._5053b'
+	'Laboulbenia_pedicellata_D._Haelew._5348b'
+	'Laboulbenia_pedicellata_D._Haelew._5644a'
+	'Laboulbenia_pedicellata_D._Haelew._5676a'
+	'Laboulbenia_pedicellata_D._Haelew._5699a'
+	'Laboulbenia_pedicellata_D._Haelew._5700a'
+	'Laboulbenia_pedicellata_D._Haelew._5703a'
+	'Laboulbenia_pedicellata_D._Haelew._5704a'
+	'Laboulbenia_pedicellata_D._Haelew._5715a'
+	'Laboulbenia_pedicellata_D._Haelew._5719a'
+	'Laboulbenia_pedicellata_D._Haelew._6565a'
+	'Laboulbenia_pedicellata_D._Haelew._7177a'
+	'Laboulbenia_pedicellata_H84-1_KY350537'
+	'Laboulbenia_perplexa_D._Haelew._4195c'
+	'Laboulbenia_pheropsophi_D._Haelew._1009a'
+	'Laboulbenia_pheropsophi_D._Haelew._1009b'
+	'Laboulbenia_philonthi_D._Haelew._6518a'
+	'Laboulbenia_philonthi_D._Haelew._6604a'
+	'Laboulbenia_philonthi_D._Haelew._6622a'
+	'Laboulbenia_philonthi_MG155'
+	'Laboulbenia_pseudomasei_ADK6258'
+	'Laboulbenia_pseudomasei_ADK6368'
+	'Laboulbenia_pseudomasei_ADK6418'
+	'Laboulbenia_pseudomasei_D._Haelew._4581a'
+	'Laboulbenia_pseudomasei_E13T4'
+	'Laboulbenia_pterostichi_D._Haelew._4678b'
+	'Laboulbenia_quarantenae_D._Haelew._5696a'
+	'Laboulbenia_quarantenae_E13T12_MT371368'
+	'Laboulbenia_rougetii_D._Haelew._4772b'
+	'Laboulbenia_shanorii_D._Haelew._6551a'
+	'Laboulbenia_shanorii_D._Haelew._6551b'
+	'Laboulbenia_shanorii_D._Haelew._6554a'
+	'Laboulbenia_shanorii_D._Haelew._7154a'
+	'Laboulbenia_slackensis_D._Haelew._4128a'
+	'Laboulbenia_slackensis_D._Haelew._4131a'
+	'Laboulbenia_slackensis_D._Haelew._4155a'
+	'Laboulbenia_sp._D._Haelew._1113d'
+	'Laboulbenia_sp._D._Haelew._4256a'
+	'Laboulbenia_sp._D._Haelew._6480a'
+	'Laboulbenia_sp._D._Haelew._6504a'
+	'Laboulbenia_sp._D._Haelew._6574a'
+	'Laboulbenia_sp._D._Haelew._967a'
+	'Laboulbenia_sp._isolate_D._Haelew._971a'
+	'Laboulbenia_sp_D._Haelew._5705a'
+	'Laboulbenia_sp_D._Haelew._5705c'
+	'Laboulbenia_sp_D._Haelew._5707a'
+	'Laboulbenia_sp_D._Haelew._5708a'
+	'Laboulbenia_sp_D._Haelew._5710a'
+	'Laboulbenia_sp_D._Haelew._7179a'
+	'Laboulbenia_spissa_nom._prov._D._Haelew._4199c'
+	'Laboulbenia_spissa_nom._prov._D._Haelew._4199d'
+	'Laboulbenia_spissa_nom._prov._D._Haelew._4199e'
+	'Laboulbenia_stenolophi_D._Haelew._6766a'
+	'Laboulbenia_stilicicola_D._Haelew._4057a'
+	'Laboulbenia_stilicicola_D._Haelew._4057c'
+	'Laboulbenia_stilicicola_D._Haelew._5723a'
+	'Laboulbenia_stilicicola_D._Haelew._5724a'
+	'Laboulbenia_stilicicola_D._Haelew_1467a_MN394856'
+	'Laboulbenia_sylvatica_D._Haelew._6847a'
+	'Laboulbenia_systenae_D._Haelew_1342b_MN394857'
+	'Laboulbenia_systenae_D._Haelew_1342c_MN394858'
+	'Laboulbenia_temperei_D._Haelew._3962c'
+	'Laboulbenia_thaxteri_D._Haelew._3982d'
+	'Laboulbenia_thaxteri_D._Haelew._4064a'
+	'Laboulbenia_thaxteri_D._Haelew._6762a'
+	'Laboulbenia_vulgaris_ADK5557'
+	'Laboulbenia_vulgaris_D.Haelew._6636a'
+	'Laboulbenia_vulgaris_D._Haelew._3069a'
+	'Laboulbenia_vulgaris_D._Haelew._3774a'
+	'Laboulbenia_vulgaris_D._Haelew._3775a'
+	'Laboulbenia_vulgaris_D._Haelew._3776b'
+	'Laboulbenia_vulgaris_D._Haelew._3777a'
+	'Laboulbenia_vulgaris_D._Haelew._4231b'
+	'Laboulbenia_vulgaris_D._Haelew._4375a'
+	'Laboulbenia_vulgaris_D._Haelew._4711a'
+	'Laboulbenia_vulgaris_D._Haelew._5347b'
+	'Laboulbenia_vulgaris_D._Haelew._5650a'
+	'Laboulbenia_vulgaris_D._Haelew._5654a'
+	'Laboulbenia_vulgaris_D._Haelew._5664a'
+	'Laboulbenia_vulgaris_D._Haelew._5667a'
+	'Laboulbenia_vulgaris_D._Haelew._5675a'
+	'Laboulbenia_vulgaris_D._Haelew._5688a'
+	'Laboulbenia_vulgaris_D._Haelew._5689a'
+	'Laboulbenia_vulgaris_D._Haelew._5690a'
+	'Laboulbenia_vulgaris_D._Haelew._5697a'
+	'Laboulbenia_vulgaris_D._Haelew._5702a'
+	'Laboulbenia_vulgaris_D._Haelew._5709a'
+	'Laboulbenia_vulgaris_D._Haelew._5714a'
+	'Laboulbenia_vulgaris_D._Haelew._5716a'
+	'Laboulbenia_vulgaris_D._Haelew._5727a'
+	'Laboulbenia_vulgaris_D._Haelew._5728a'
+	'Laboulbenia_vulgaris_D._Haelew._6515a'
+	'Laboulbenia_vulgaris_D._Haelew._6515b'
+	'Laboulbenia_vulgaris_D._Haelew._6516a'
+	'Laboulbenia_vulgaris_D._Haelew._6635a'
+	'Laboulbenia_vulgaris_D._Haelew._6840a'
+	'Laboulbenia_vulgaris_D._Haelew._7184a'
+	'Laboulbenia_vulgaris_D._Haelew_1455a_MN397135'
+	'Laboulbenia_vulgaris_D._Haelew_1455b_MN397136'
+	'Laboulbenia_vulgaris_D._Haelew_1459a_MN397137'
+	'Laboulbenia_vulgaris_D._Haelew_1460a_MN397138'
+	'Laboulbenia_vulgaris_E0T6_MT703821'
+	'Laboulbenia_vulgaris_E10T2_MT703822'
+	'Laboulbenia_vulgaris_E11T6_MT703823'
+	'Misgomyces_dyschirii_LG487'
+	'Nycteromyces_streblidinus_D._Haelew._1324e'
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] ('Botryandromyces_heteroceri_D._Haelew._4197b':0.586763,(((((((((((('Hesperomyces_parexochomi_D._Haelew._1465b':3.730652,'Nycteromyces_streblidinus_D._Haelew._1324e':3.121141)[&label=100]:2.438438,(Eucantharomyces_egae_LG359:1.427083,Misgomyces_dyschirii_LG487:0.538135)[&label=98]:1.872903)[&label=58]:0.746463,((('Laboulbenia_insigninoda_D._Haelew._4202b':0.001097,'Laboulbenia_insigninoda_D._Haelew._4203a':3.0E-6)[&label=100]:0.233257,(((('Laboulbenia_cf._dorstii_D._Haelew._4194c':0.123073,'Laboulbenia_sp._D._Haelew._1113d':0.131507)[&label=59]:0.030494,('Laboulbenia_systenae_D._Haelew_1342b_MN394857':3.0E-6,'Laboulbenia_systenae_D._Haelew_1342c_MN394858':2.0E-6)[&label=100]:0.094177)[&label=85]:0.134451,'Laboulbenia_sp._isolate_D._Haelew._971a':0.061029)[&label=96]:0.346717,(('Laboulbenia_pheropsophi_D._Haelew._1009b':2.0E-6,'Laboulbenia_pheropsophi_D._Haelew._1009a':2.0E-6)[&label=100]:0.181245,(('Laboulbenia_spissa_nom._prov._D._Haelew._4199c':2.0E-6,'Laboulbenia_spissa_nom._prov._D._Haelew._4199d':2.0E-6)[&label=89]:2.0E-6,'Laboulbenia_spissa_nom._prov._D._Haelew._4199e':2.0E-6)[&label=100]:0.302442)[&label=21]:0.012829)[&label=25]:0.030342)[&label=18]:0.013957,(('Laboulbenia_galeritae_D._Haelew._4181a':2.0E-6,'Laboulbenia_galeritae_D._Haelew._4182b':3.0E-6)[&label=100]:0.046328,'Laboulbenia_perplexa_D._Haelew._4195c':0.075465)[&label=95]:0.132137)[&label=26]:2.0E-6)[&label=23]:0.081276,'Laboulbenia_cf._disonichae_D._Haelew._4194b':0.593137)[&label=5]:3.0E-6,((((('Laboulbenia_bradycelli_D._Haelew._5564a':2.0E-6,'Laboulbenia_bradycelli_D._Haelew._5903a':6.87E-4)[&label=97]:0.03482,'Laboulbenia_benjaminii_D._Haelew._3758a':0.008425)[&label=94]:0.042942,('Laboulbenia_stenolophi_D._Haelew._6766a':0.001442,'Laboulbenia_anoplogenii_D._Haelew._4479b':2.0E-6)[&label=100]:0.332838)[&label=58]:0.022304,'Laboulbenia_pterostichi_D._Haelew._4678b':0.133811)[&label=92]:0.08408,('Laboulbenia_eubradycelli_D._Haelew._4093a':0.002422,'Laboulbenia_eubradycelli_D._Haelew._4196b':3.0E-6)[&label=98]:0.125164)[&label=30]:0.028342)[&label=2]:0.012523,((('Laboulbenia_bruchii_D._Haelew._1346b':0.117919,'Laboulbenia_sp._D._Haelew._967a':0.398015)[&label=92]:0.391784,'Laboulbenia_temperei_D._Haelew._3962c':0.672941)[&label=24]:0.035225,('Laboulbenia_hyalopoda_D._Haelew._3755a':0.190701,'Laboulbenia_casnoniae_D._Haelew._1746a':0.140225)[&label=24]:0.007565)[&label=9]:0.034374)[&label=7]:0.022936,(((((('Laboulbenia_collae_D._Haelew_1456b_MN394845':0.001423,'Laboulbenia_collae_D._Haelew_1461b_MN397131':2.0E-6)[&label=48]:3.0E-6,'Laboulbenia_collae_D._Haelew_1456a_MN394844':2.0E-6)[&label=27]:2.0E-6,((('Laboulbenia_collae_D._Haelew_1461a_MN397130':7.25E-4,'Laboulbenia_collae_D._Haelew._4101b':2.0E-6)[&label=27]:2.0E-6,'Laboulbenia_collae_D._Haelew._3038b':2.0E-6)[&label=29]:3.0E-6,('Laboulbenia_collae_D._Haelew._4308b':0.001072,'Laboulbenia_collae_D._Haelew._3038a':2.0E-6)[&label=36]:3.83E-4)[&label=10]:2.0E-6)[&label=49]:3.0E-6,'Laboulbenia_collae_D._Haelew._6765a':0.001441)[&label=99]:0.238664,(('Laboulbenia_quarantenae_D._Haelew._5696a':3.0E-6,Laboulbenia_quarantenae_E13T12_MT371368:2.0E-6)[&label=98]:0.03078,'Laboulbenia_vulgaris_D._Haelew._5675a':0.037241)[&label=92]:0.053667)[&label=14]:0.011555,(((((((((('Laboulbenia_flagellata_D._Haelew_1454a':2.0E-6,('Laboulbenia_flagellata_D._Haelew_1454b':3.0E-6,('Laboulbenia_flagellata_D._Haelew._3966a':2.0E-6,('Laboulbenia_flagellata_D._Haelew._4101a':0.001861,'Laboulbenia_flagellata_D._Haelew_1458a':2.0E-6)[&label=40]:3.0E-6)[&label=62]:2.0E-6)[&label=62]:8.74E-4)[&label=39]:3.0E-6,'Laboulbenia_flagellata_D._Haelew._5649a':2.0E-6)[&label=39]:3.0E-6,'Laboulbenia_flagellata_D._Haelew._6517a':2.0E-6)[&label=40]:3.0E-6,'Laboulbenia_flagellata_D._Haelew._4099a':0.002085)[&label=60]:0.001097,'Laboulbenia_sylvatica_D._Haelew._6847a':8.09E-4)[&label=95]:0.035623,(((((((((('Laboulbenia_flagellata_D._Haelew_1457b':0.001639,(('Laboulbenia_flagellata_D._Haelew._3321c':2.0E-6,'Laboulbenia_flagellata_D._Haelew._3321d':2.0E-6)[&label=34]:2.0E-6,('Laboulbenia_flagellata_D._Haelew._5729a':0.001891,'Laboulbenia_flagellata_D._Haelew_1457a':2.0E-6)[&label=18]:2.0E-6)[&label=24]:2.0E-6)[&label=42]:0.00372,Laboulbenia_flagellata_H85-1_KY350538:2.0E-6)[&label=34]:2.53E-4,'Laboulbenia_flagellata_D._Haelew_1457c':2.0E-6)[&label=11]:1.0E-6,'Laboulbenia_flagellata_D._Haelew._6770b':2.0E-6)[&label=8]:0.00101,(((('Laboulbenia_flagellata_D._Haelew._5712a':2.0E-6,'Laboulbenia_flagellata_D._Haelew._5576a':0.024356)[&label=58]:0.002135,'Laboulbenia_flagellata_D._Haelew._7308a':2.0E-6)[&label=80]:0.009681,'Laboulbenia_flagellata_D._Haelew._7308b':2.0E-6)[&label=97]:0.017183,('Laboulbenia_flagellata_D._Haelew._4538a':3.0E-6,Laboulbenia_flagellata_E11T11_MT703824:2.0E-6)[&label=65]:0.003752)[&label=36]:0.001363)[&label=6]:3.0E-6,(('Laboulbenia_flagellata_D._Haelew._4733a':2.0E-6,'Laboulbenia_flagellata_D._Haelew._5354a':2.0E-6)[&label=7]:2.0E-6,'Laboulbenia_flagellata_D._Haelew._5755a':2.0E-6)[&label=4]:2.0E-6)[&label=16]:3.0E-6,'Laboulbenia_flagellata_D._Haelew._5711a':0.018448)[&label=24]:0.004574,'Laboulbenia_flagellata_D._Haelew._5991a':0.001914)[&label=7]:3.0E-6,('Laboulbenia_flagellata_D._Haelew._4480a':0.009074,(('Laboulbenia_flagellata_D._Haelew._6617b':3.0E-6,Laboulbenia_flagellata_isolate_E13T1_MT703825:0.00866)[&label=88]:0.001683,'Laboulbenia_flagellata_D._Haelew._6617a':2.0E-6)[&label=48]:0.013099)[&label=54]:0.011717)[&label=14]:0.00104,('Laboulbenia_elaphri_D._Haelew._5732a':0.016448,(('Laboulbenia_expectata_D._Haelew._4363a':2.0E-6,'Laboulbenia_flagellata_D._Haelew._4483a':2.0E-6)[&label=86]:2.0E-6,'Laboulbenia_expectata_D._Haelew._5577a':2.0E-6)[&label=100]:0.025922)[&label=23]:0.002021)[&label=83]:0.027184)[&label=64]:0.019263,(('Laboulbenia_flagellata_D._Haelew._3769a':3.0E-6,Laboulbenia_flagellata_isolate_E13T11_MT703826:2.0E-6)[&label=35]:3.0E-6,'Laboulbenia_flagellata_D.Haelew._6788a':3.0E-6)[&label=87]:0.025179)[&label=82]:0.054422,(((('Laboulbenia_pseudomasei_D._Haelew._4581a':0.047657,(Laboulbenia_pseudomasei_ADK6258:0.00637,Laboulbenia_pseudomasei_ADK6418:2.0E-6)[&label=53]:2.0E-6)[&label=45]:0.0117,Laboulbenia_pseudomasei_ADK6368:2.0E-6)[&label=43]:0.003735,Laboulbenia_pseudomasei_E13T4:0.022656)[&label=44]:0.01427,'Laboulbenia_rougetii_D._Haelew._4772b':0.081074)[&label=35]:0.011662)[&label=46]:0.016863,((('Laboulbenia_elongata_D._Haelew._4179a':0.028492,('Laboulbenia_elongata_D._Haelew._4183a':2.0E-6,('Laboulbenia_elongata_D._Haelew._4184a':2.0E-6,'Laboulbenia_elongata_D._Haelew._4187b':2.0E-6)[&label=97]:2.0E-6)[&label=100]:0.044296)[&label=98]:0.040134,'Laboulbenia_magnifica_sp._nov._D._Haelew._4645b':0.01813)[&label=94]:0.029298,('Laboulbenia_sp._D._Haelew._6504a':3.0E-6,'Laboulbenia_sp._D._Haelew._6480a':2.0E-6)[&label=99]:0.03954)[&label=54]:0.011848)[&label=70]:0.044095,('Laboulbenia_giardii_D._Haelew._3052a':2.0E-6,('Laboulbenia_giardii_D._Haelew._4154a':2.0E-6,'Laboulbenia_giardii_D._Haelew._4170a':2.0E-6)[&label=88]:2.0E-6)[&label=100]:0.169597)[&label=28]:0.016425)[&label=4]:0.01522)[&label=2]:0.021938,(((('Laboulbenia_cristata_D._Haelew._3770a':0.003447,(('Laboulbenia_cristata_D._Haelew._3970a':2.0E-6,('Laboulbenia_cristata_D._Haelew._3970b':2.0E-6,'Laboulbenia_cristata_D._Haelew._3970d':2.0E-6)[&label=69]:2.0E-6)[&label=99]:0.007174,(('Laboulbenia_cristata_D._Haelew._5713c':3.0E-6,'Laboulbenia_cristata_D._Haelew._6790a':2.0E-6)[&label=94]:0.002801,(('Laboulbenia_cristata_D._Haelew._6624a':2.0E-6,'Laboulbenia_cristata_D._Haelew._6625a':2.0E-6)[&label=99]:2.0E-6,'Laboulbenia_cristata_D._Haelew._6623a':2.0E-6)[&label=74]:0.002821)[&label=26]:2.0E-6)[&label=57]:0.001671)[&label=93]:0.112169,'Laboulbenia_diopsidis_D._Haelew_1254a_MN394848':0.21095)[&label=99]:0.400808,(((((('Laboulbenia_fasciculata_D._Haelew._3044a':2.0E-6,'Laboulbenia_fasciculata_D._Haelew._5902a':2.0E-6)[&label=100]:2.0E-6,Laboulbenia_fasciculata_ex_Patrobus_atrorufus_ADK6261:3.0E-6)[&label=100]:0.042101,('Laboulbenia_fasciculata_D._Haelew._3045a':3.0E-6,'Laboulbenia_fasciculata_f_omophroni_D._Haelew._5756a':2.0E-6)[&label=100]:0.030174)[&label=98]:0.300242,(('Laboulbenia_bicornis_D._Haelew._1229b':2.0E-6,'Laboulbenia_bicornis_D._Haelew._4333a':2.0E-6)[&label=100]:0.280986,('Laboulbenia_gyrinicola_D._Haelew._4489a':2.0E-6,'Laboulbenia_gyrinicola_D._Haelew._4489b':0.007761)[&label=100]:0.120187)[&label=99]:0.278249)[&label=56]:0.078943,(('Laboulbenia_inflata_D._Haelew._6786a':3.0E-6,'Laboulbenia_sp._D._Haelew._6574a':2.0E-6)[&label=100]:0.017528,((('Laboulbenia_philonthi_D._Haelew._6518a':3.0E-6,'Laboulbenia_philonthi_D._Haelew._6622a':3.0E-6)[&label=100]:0.007045,Laboulbenia_philonthi_MG155:2.0E-6)[&label=85]:0.012806,'Laboulbenia_philonthi_D._Haelew._6604a':0.04986)[&label=87]:0.066984)[&label=91]:0.119178)[&label=54]:0.137931,((('Laboulbenia_argutoris_D._Haelew._3035a':0.001776,'Laboulbenia_aubryi_D._Haelew._3756a':2.0E-6)[&label=62]:0.001433,'Laboulbenia_argutoris_D._Haelew._4095a':2.0E-6)[&label=72]:3.37E-4,'Laboulbenia_argutoris_D._Haelew._4465b':2.0E-6)[&label=99]:0.17826)[&label=15]:0.02003)[&label=9]:0.023301,('Laboulbenia_sp_D._Haelew._7179a':0.533059,(('Laboulbenia_ophoni_D._Haelew._4083a':3.0E-6,'Laboulbenia_ophoni_D._Haelew._4714a':2.0E-6)[&label=100]:0.028726,'Laboulbenia_sp._D._Haelew._4256a':0.018238)[&label=93]:0.072619)[&label=22]:0.024227)[&label=8]:0.016857)[&label=1]:3.0E-6,(((('Laboulbenia_anisodactyli_D._Haelew._6787a':0.006464,('Laboulbenia_coneglianensis_D._Haelew._6609a':2.0E-6,'Laboulbenia_coneglianensis_D._Haelew._6789a':2.0E-6)[&label=56]:2.0E-6)[&label=97]:0.02869,(('Laboulbenia_cf._coneglianensis_D._Haelew._4715a':0.045994,'Laboulbenia_algerina_D._Haelew._5406a':0.050426)[&label=73]:0.016951,(('Laboulbenia_coneglianensis_D._Haelew._3759a':0.020337,Laboulbenia_coneglanensis_MG029H_MN394847:2.0E-6)[&label=61]:3.0E-6,Laboulbenia_coneglanensis_MG029G_MN394846:2.0E-6)[&label=70]:2.0E-6)[&label=40]:0.006471)[&label=57]:0.016324,'Laboulbenia_melanaria_D._Haelew._5353a':0.061121)[&label=88]:0.103762,((((((('Laboulbenia_notiophili_D._Haelew._3334a':3.0E-6,'Laboulbenia_notiophili_D._Haelew._5506a':3.0E-6)[&label=45]:0.001701,('Laboulbenia_notiophili_D._Haelew._5505a':2.0E-6,'Laboulbenia_notiophili_D._Haelew._6763a':0.002316)[&label=31]:4.66E-4)[&label=63]:8.91E-4,'Laboulbenia_notiophili_D._Haelew._4235a':0.001448)[&label=63]:0.002616,(('Laboulbenia_notiophili_D._Haelew._5356a':3.0E-6,('Laboulbenia_notiophili_D._Haelew._5363a':3.0E-6,((('Laboulbenia_notiophili_D._Haelew._5405a':2.0E-6,'Laboulbenia_notiophili_D._Haelew._6003a':2.0E-6)[&label=57]:2.0E-6,('Laboulbenia_notiophili_D._Haelew._5725a':9.93E-4,(Laboulbenia_notiophili_ADK6360-3:2.0E-6,Laboulbenia_notiophili_ADK6422:2.0E-6)[&label=65]:3.0E-6)[&label=49]:2.0E-6)[&label=53]:2.0E-6,'Laboulbenia_notiophili_D._Haelew._5726a':3.0E-6)[&label=45]:2.0E-6)[&label=60]:2.0E-6)[&label=95]:0.005937,'Laboulbenia_metableti_D._Haelew._4573a':0.005125)[&label=34]:0.001121)[&label=15]:2.0E-6,(((('Laboulbenia_stilicicola_D._Haelew._4057a':0.002666,'Laboulbenia_stilicicola_D._Haelew._4057c':2.0E-6)[&label=26]:2.0E-6,'Laboulbenia_stilicicola_D._Haelew._5723a':2.0E-6)[&label=25]:2.0E-6,'Laboulbenia_stilicicola_D._Haelew._5724a':2.0E-6)[&label=57]:3.0E-6,'Laboulbenia_stilicicola_D._Haelew_1467a_MN394856':2.0E-6)[&label=65]:0.006221)[&label=49]:0.001766,(('Laboulbenia_notiophili_D._Haelew._4193a':2.0E-6,'Laboulbenia_notiophili_D._Haelew._4728a':2.0E-6)[&label=35]:2.0E-6,'Laboulbenia_notiophili_D._Haelew._4476a':2.0E-6)[&label=50]:2.0E-6)[&label=73]:0.038731,'Laboulbenia_calathi_D._Haelew._1007a':0.038901)[&label=82]:0.077907)[&label=83]:0.107925)[&label=12]:0.008297,(((('Laboulbenia_elaphricola_D._Haelew._4103a':0.018195,('Laboulbenia_vulgaris_D._Haelew._5689a':2.0E-6,'Laboulbenia_vulgaris_D._Haelew._5690a':2.0E-6)[&label=100]:0.022165)[&label=100]:0.080507,('Laboulbenia_thaxteri_D._Haelew._3982d':2.0E-6,('Laboulbenia_thaxteri_D._Haelew._6762a':0.001535,'Laboulbenia_thaxteri_D._Haelew._4064a':0.007458)[&label=65]:0.002407)[&label=100]:0.138258)[&label=50]:0.028118,('Laboulbenia_vulgaris_D._Haelew._5347b':0.001769,('Laboulbenia_vulgaris_D._Haelew._5702a':0.002167,'Laboulbenia_vulgaris_D._Haelew._4711a':2.0E-6)[&label=76]:0.004219)[&label=100]:0.124666)[&label=49]:0.033267,((((('Laboulbenia_kobilae_D._Haelew._6549a':0.001897,'Laboulbenia_kobilae_D._Haelew._6553a':8.76E-4)[&label=100]:0.004945,((('Laboulbenia_kobilae_D._Haelew._6553d':3.0E-6,'Laboulbenia_shanorii_D._Haelew._6554a':2.0E-6)[&label=44]:3.0E-6,'Laboulbenia_shanorii_D._Haelew._7154a':0.002544)[&label=63]:0.001172,('Laboulbenia_shanorii_D._Haelew._6551a':0.034745,'Laboulbenia_shanorii_D._Haelew._6551b':0.015972)[&label=98]:0.005752)[&label=55]:5.3E-4)[&label=98]:0.041646,((((((((((('Laboulbenia_nebriae_D._Haelew._5706a':0.003615,((((('Laboulbenia_sp_D._Haelew._5707a':0.002814,'Laboulbenia_vulgaris_D._Haelew._5727a':6.92E-4)[&label=34]:4.44E-4,'Laboulbenia_vulgaris_D._Haelew._4231b':0.003389)[&label=8]:2.0E-6,'Laboulbenia_vulgaris_D._Haelew._4375a':2.0E-6)[&label=5]:2.0E-6,'Laboulbenia_vulgaris_D._Haelew._3776b':2.0E-6)[&label=4]:2.0E-6,'Laboulbenia_vulgaris_D._Haelew._3774a':2.0E-6)[&label=31]:1.59E-4)[&label=21]:0.002405,'Laboulbenia_vulgaris_D.Haelew._6636a':2.0E-6)[&label=12]:0.002412,'Laboulbenia_vulgaris_D._Haelew._5728a':2.0E-6)[&label=18]:0.001883,(('Laboulbenia_sp_D._Haelew._5705a':3.0E-6,'Laboulbenia_sp_D._Haelew._5705c':2.0E-6)[&label=100]:3.0E-6,'Laboulbenia_vulgaris_D._Haelew._5714a':2.0E-6)[&label=51]:0.018986))[&label=5]:3.0E-6,Laboulbenia_vulgaris_E10T2_MT703822:0.006623)[&label=1]:2.0E-6,Laboulbenia_vulgaris_E0T6_MT703821:2.0E-6)[&label=3]:2.0E-6,(Laboulbenia_vulgaris_ADK5557:2.0E-6,Laboulbenia_vulgaris_E11T6_MT703823:0.006621)[&label=42]:0.006576)[&label=19]:0.010635,((('Laboulbenia_vulgaris_D._Haelew_1455a_MN397135':3.0E-6,'Laboulbenia_vulgaris_D._Haelew_1455b_MN397136':2.0E-6)[&label=50]:2.0E-6,'Laboulbenia_vulgaris_D._Haelew_1459a_MN397137':2.0E-6)[&label=55]:2.0E-6,('Laboulbenia_vulgaris_D._Haelew._5688a':0.002276,'Laboulbenia_vulgaris_D._Haelew_1460a_MN397138':2.0E-6)[&label=33]:2.0E-6)[&label=77]:0.038664)[&label=18]:0.001447,('Laboulbenia_sp_D._Haelew._5710a':0.056563,((('Laboulbenia_vulgaris_D._Haelew._6515a':0.002104,'Laboulbenia_vulgaris_D._Haelew._6515b':2.0E-6)[&label=53]:2.0E-6,'Laboulbenia_vulgaris_D._Haelew._6516a':2.0E-6)[&label=92]:0.045863,'Laboulbenia_vulgaris_D._Haelew._3069a':0.030601)[&label=55]:3.0E-6)[&label=32]:0.009528)[&label=70]:0.02232,((((((('Laboulbenia_vulgaris_D._Haelew._5650a':2.0E-6,'Laboulbenia_vulgaris_D._Haelew._5664a':2.0E-6)[&label=66]:2.0E-6,'Laboulbenia_vulgaris_D._Haelew._5667a':2.0E-6)[&label=66]:2.0E-6,'Laboulbenia_vulgaris_D._Haelew._5654a':2.0E-6)[&label=66]:3.0E-6,'Laboulbenia_vulgaris_D._Haelew._3777a':2.0E-6)[&label=80]:3.0E-6,'Laboulbenia_vulgaris_D._Haelew._5697a':2.0E-6)[&label=97]:0.021519,(('Laboulbenia_vulgaris_D._Haelew._6635a':0.001958,'Laboulbenia_vulgaris_D._Haelew._3775a':0.006165)[&label=93]:0.005966,'Laboulbenia_vulgaris_D._Haelew._7184a':0.010916)[&label=95]:0.018777)[&label=60]:0.002152,'Laboulbenia_vulgaris_D._Haelew._6840a':0.020514)[&label=92]:0.018237)[&label=72]:0.01958)[&label=70]:0.011003,'Laboulbenia_vulgaris_D._Haelew._5716a':0.120386)[&label=73]:0.026442,(('Laboulbenia_murmanica_D._Haelew._4334a':0.00599,((((('Laboulbenia_murmanica_D._Haelew._5603a':2.0E-6,'Laboulbenia_murmanica_D._Haelew._5617a':2.0E-6)[&label=76]:2.0E-6,'Laboulbenia_murmanica_D._Haelew._5619a':2.0E-6)[&label=50]:2.0E-6,'Laboulbenia_murmanica_D._Haelew._5631a':2.0E-6)[&label=22]:2.0E-6,'Laboulbenia_murmanica_D._Haelew._5636a':2.0E-6)[&label=80]:2.0E-6,'Laboulbenia_murmanica_D._Haelew._5622a':2.0E-6)[&label=89]:0.007012)[&label=99]:0.092526,('Laboulbenia_sp_D._Haelew._5708a':0.16079,'Laboulbenia_vulgaris_D._Haelew._5709a':0.133899)[&label=54]:0.015963)[&label=23]:0.006687)[&label=29]:0.017262)[&label=53]:0.025168)[&label=70]:0.070658,((((((('Laboulbenia_pedicellata_D._Haelew._4173a':3.0E-6,'Laboulbenia_pedicellata_D._Haelew._4173b':2.0E-6)[&label=100]:0.027489,'Laboulbenia_pedicellata_D._Haelew._3061a':0.007627)[&label=74]:0.026191,((('Laboulbenia_pedicellata_D._Haelew._5700a':2.0E-6,'Laboulbenia_pedicellata_D._Haelew._6565a':2.0E-6)[&label=100]:3.0E-6,'Laboulbenia_pedicellata_D._Haelew._5719a':2.0E-6)[&label=85]:2.0E-6,'Laboulbenia_pedicellata_D._Haelew._5053b':2.0E-6)[&label=89]:0.033689)[&label=40]:2.0E-6,(('Laboulbenia_pedicellata_D._Haelew._3230b':0.015371,Laboulbenia_pedicellata_ADK6252:2.0E-6)[&label=40]:3.0E-6,('Laboulbenia_pedicellata_D._Haelew._5644a':3.0E-6,Laboulbenia_pedicellata_H84-1_KY350537:2.0E-6)[&label=75]:0.013045)[&label=60]:0.013066)[&label=48]:0.023195,'Laboulbenia_pedicellata_D._Haelew._5676a':0.047165)[&label=87]:0.037738,'Laboulbenia_pedicellata_D._Haelew._7177a':0.097267)[&label=82]:0.02506,(((('Laboulbenia_pedicellata_D._Haelew._5699a':3.0E-6,(('Laboulbenia_pedicellata_D._Haelew._4383a':2.0E-6,'Laboulbenia_pedicellata_D._Haelew._5348b':0.001523)[&label=65]:5.8E-5,'Laboulbenia_pedicellata_D._Haelew._4392a':2.0E-6)[&label=74]:1.05E-4)[&label=99]:0.068067,('Laboulbenia_pedicellata_D._Haelew._5703a':2.0E-6,'Laboulbenia_pedicellata_D._Haelew._5704a':2.0E-6)[&label=100]:0.093044)[&label=92]:0.025565,'Laboulbenia_pedicellata_D._Haelew._3062a':0.208594)[&label=57]:0.02157,'Laboulbenia_pedicellata_D._Haelew._5715a':0.071873)[&label=23]:0.015895)[&label=87]:0.143369)[&label=69]:0.057901,((('Laboulbenia_clivinalis_D._Haelew._3976a':0.008334,'Laboulbenia_clivinalis_D._Haelew._3037a':2.0E-6)[&label=66]:0.002478,'Laboulbenia_clivinalis_D._Haelew._5568a':0.003118)[&label=99]:0.096165,((Laboulbenia_littoralis_ADK5159:3.0E-6,('Laboulbenia_littoralis_D._Haelew._5585a':2.0E-6,'Laboulbenia_littoralis_D._Haelew._5609a':2.0E-6)[&label=100]:0.002394)[&label=96]:0.008529,('Laboulbenia_slackensis_D._Haelew._4155a':3.0E-6,('Laboulbenia_slackensis_D._Haelew._4128a':0.001628,'Laboulbenia_slackensis_D._Haelew._4131a':2.0E-6)[&label=99]:3.0E-6)[&label=99]:0.009267)[&label=93]:0.097613)[&label=81]:0.040951)[&label=75]:0.177088,Botryandromyces_ornatus_AW821:0.147775);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#000000;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="Arial";
+	set branchLabels.fontSize=12;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=600;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=553;
+	set legend.attribute=null;
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="Node ages";
+	set nodeLabels.fontName="Arial";
+	set nodeLabels.fontSize=12;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=false;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute=null;
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute=null;
+	set nodeShapeInternal.colourAttribute=null;
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute=null;
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=12.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="Arial";
+	set tipLabels.fontSize=12;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=true;
+	set trees.orderType="decreasing";
+	set trees.rooting=true;
+	set trees.rootingType="User Selection";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
